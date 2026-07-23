@@ -1,0 +1,180 @@
+{
+  "$id": "mettaext.pass2_candidate_fragment.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority": {
+      "const": "semantic_candidate"
+    },
+    "candidate_set": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_count": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "confidence_scale": {
+          "const": "integer_basis_points_0_to_10000"
+        },
+        "ordering": {
+          "const": "ascending_first_witness_byte_start_then_candidate_id"
+        }
+      },
+      "required": [
+        "ordering",
+        "confidence_scale",
+        "candidate_count"
+      ],
+      "type": "object"
+    },
+    "candidates": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "candidate_id": {
+            "pattern": "^candidate\\.entity_reference\\.[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "candidate_type": {
+            "const": "entity_reference_candidate"
+          },
+          "confidence_basis_points": {
+            "maximum": 10000,
+            "minimum": 0,
+            "type": "integer"
+          },
+          "occurrence_count": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "proposed_kind": {
+            "enum": [
+              "person",
+              "place",
+              "organization",
+              "collective",
+              "title_or_role",
+              "object_or_artifact",
+              "unknown_entity_like"
+            ]
+          },
+          "rationale_codes": {
+            "items": {
+              "enum": [
+                "explicit_speaker_surface",
+                "repeated_surface",
+                "single_surface",
+                "contextual_name_pattern",
+                "contextual_place_pattern",
+                "contextual_title_pattern",
+                "unresolved_semantic_kind"
+              ]
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "surface": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "witness_ids": {
+            "items": {
+              "pattern": "^witness\\.surface_candidate\\.[0-9a-f]{24}$",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "candidate_id",
+          "candidate_type",
+          "surface",
+          "proposed_kind",
+          "confidence_basis_points",
+          "rationale_codes",
+          "witness_ids",
+          "occurrence_count"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "contract": {
+      "const": "mettaext.pass2_candidate_fragment.v0.1"
+    },
+    "producer": {
+      "additionalProperties": false,
+      "properties": {
+        "component": {
+          "const": "pass2_candidate_builder"
+        },
+        "system": {
+          "const": "mettaext"
+        },
+        "version": {
+          "const": "0.1.0"
+        }
+      },
+      "required": [
+        "system",
+        "component",
+        "version"
+      ],
+      "type": "object"
+    },
+    "promotion_state": {
+      "const": "proposal_only"
+    },
+    "upstream": {
+      "additionalProperties": false,
+      "properties": {
+        "receipt_contract": {
+          "const": "mettaext.ticket_validation_receipt.v0.1"
+        },
+        "receipt_file_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "receipt_hash": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "witness_contract": {
+          "const": "mettaext.scene_source_witness.v0.1"
+        },
+        "witness_fixture_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "receipt_contract",
+        "receipt_hash",
+        "receipt_file_sha256",
+        "witness_contract",
+        "witness_fixture_sha256",
+        "source_sha256"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "contract",
+    "authority",
+    "promotion_state",
+    "upstream",
+    "producer",
+    "candidate_set",
+    "candidates"
+  ],
+  "title": "Mettaext Pass 2 semantic candidate fragment v0.1",
+  "type": "object"
+}

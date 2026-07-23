@@ -1,0 +1,41 @@
+{
+  "$id": "mettaext.pass2_trusted_upstream.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "expected_receipt_file_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "expected_receipt_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "lock_contract": {
+      "const": "mettaext.pass2_trusted_upstream.v0.1"
+    },
+    "receipt_contract": {
+      "const": "mettaext.ticket_validation_receipt.v0.1"
+    },
+    "reviewed_contract": {
+      "const": "mettaext.scene_source_witness.v0.1"
+    },
+    "upstream_ticket": {
+      "const": "mettaext-scene-source-witness-v0.1"
+    },
+    "version": {
+      "const": 1
+    }
+  },
+  "required": [
+    "lock_contract",
+    "version",
+    "upstream_ticket",
+    "receipt_contract",
+    "reviewed_contract",
+    "expected_receipt_hash",
+    "expected_receipt_file_sha256"
+  ],
+  "title": "Mettaext Pass 2 trusted Ticket 1 upstream lock v0.1",
+  "type": "object"
+}

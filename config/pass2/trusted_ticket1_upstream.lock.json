@@ -1,0 +1,9 @@
+{
+  "expected_receipt_file_sha256": "46e477869e3849591c5bbf04bae41400c3dcab5974c142e444626c9960e16763",
+  "expected_receipt_hash": "901bea232c182d78f79e4af80e3f56f0077808c2d7ecdd58c76ce70928960893",
+  "lock_contract": "mettaext.pass2_trusted_upstream.v0.1",
+  "receipt_contract": "mettaext.ticket_validation_receipt.v0.1",
+  "reviewed_contract": "mettaext.scene_source_witness.v0.1",
+  "upstream_ticket": "mettaext-scene-source-witness-v0.1",
+  "version": 1
+}
