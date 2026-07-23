@@ -1,0 +1,419 @@
+{
+  "acceptance": {
+    "ALL_80_WITNESSES_ACCOUNTED_FOR": true,
+    "ALL_CITATIONS_REPLAY_VALID": true,
+    "AUTHORITY_CLAIMS_REJECTED": true,
+    "BUILDER_DETERMINISTIC": true,
+    "CANDIDATE_IDS_RECOMPUTE": true,
+    "CANON_ACTIVITY": false,
+    "COLLISION_BRANCH_REJECTED": true,
+    "CONFIDENCE_INTEGER_BASIS_POINTS": true,
+    "CROSS_SURFACE_GROUPING_REJECTED": true,
+    "DUPLICATE_CITATIONS_REJECTED": true,
+    "FABRICATED_IDS_REJECTED": true,
+    "LEGACY_ENGAIN_FILES_UNCHANGED": true,
+    "OMITTED_WITNESSES_REJECTED": true,
+    "PASS3_CONSUMPTION": false,
+    "REPEATED_RUN_BYTES_IDENTICAL": true,
+    "RUNTIME_ACTIVITY": false,
+    "UNKNOWN_CANDIDATES_PRESERVED": true,
+    "UPSTREAM_CHAIN_REVALIDATED": true
+  },
+  "all_witness_ids_accounted_for": true,
+  "authority": "validation_evidence",
+  "baseline_git_commit": "3bb9b85be7949b299ff12ab67fffe246363a1581",
+  "builder_determinism": {
+    "builder_sha256": "f18000b53fd92902fdf433d0a712b55b678efa2bf3ee1b41dde877e33390b275",
+    "byte_identical": true,
+    "output_sha256": "54a6857df31418a21d078e0e40e7b073a77f0d1e9ea5d3e7d592fde38953bea3",
+    "runs": 2
+  },
+  "candidate_count": 28,
+  "candidate_fixture_sha256": "54a6857df31418a21d078e0e40e7b073a77f0d1e9ea5d3e7d592fde38953bea3",
+  "forbidden_activity_proof": {
+    "CANON_ACTIVITY": false,
+    "PASS3_CONSUMPTION": false,
+    "RUNTIME_ACTIVITY": false,
+    "aliased_execution_routes": [],
+    "allowed_subprocess_purposes": [
+      "builder",
+      "git_head",
+      "git_show:<protected-file>",
+      "git_status",
+      "toxic_collect",
+      "toxic_run",
+      "workspace_git_head",
+      "workspace_git_show:<protected-file>",
+      "workspace_git_status"
+    ],
+    "authorized_write_targets": [
+      "candidates/pass2/scene_01.candidate-fragment.v0.1.json",
+      "evidence/mettaext-pass2-candidate-fragment-v0.1/ticket-2.validation-receipt.v0.1.json"
+    ],
+    "dynamic_execution_call_sites": [],
+    "dynamic_execution_policy": "forbidden; tests use exact code-owned static imports",
+    "ephemeral_write_scopes": [
+      "pytest tmp_path fixtures outside repository",
+      "atomic sibling temporary files for authorized targets"
+    ],
+    "filesystem_write_call_sites": [
+      "tools/pass2/trusted_pass2_candidate_builder.py:182:_read_no_follow_from_root:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:187:_read_no_follow_from_root:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:450:_write_all:os.write",
+      "tools/pass2/trusted_pass2_candidate_builder.py:468:write_candidate_atomically:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:485:write_candidate_atomically:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:492:write_candidate_atomically:os.replace",
+      "tools/pass2/trusted_pass2_candidate_builder.py:185:_read_no_follow_from_root:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:476:write_candidate_atomically:os.open",
+      "tools/pass2/trusted_pass2_candidate_builder.py:473:write_candidate_atomically:os.mkdir",
+      "tools/pass2/trusted_pass2_candidate_builder.py:504:write_candidate_atomically:os.unlink",
+      "tools/pass2/validate_pass2_candidate_fragment.py:335:_read_no_follow:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:340:_read_no_follow:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1563:_write_receipt_only:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1579:_write_receipt_only:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1591:_write_receipt_only:os.replace",
+      "tools/pass2/validate_pass2_candidate_fragment.py:338:_read_no_follow:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1570:_write_receipt_only:os.open",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1584:_write_receipt_only:os.write",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1567:_write_receipt_only:os.mkdir",
+      "tools/pass2/validate_pass2_candidate_fragment.py:1603:_write_receipt_only:os.unlink",
+      "tests/pass2/test_pass2_candidate_fragment.py:215:test_output_path_rejects_symlink_redirection:root.mkdir",
+      "tests/pass2/test_pass2_candidate_fragment.py:217:test_output_path_rejects_symlink_redirection:outside.mkdir",
+      "tests/pass2/test_pass2_candidate_fragment.py:218:test_output_path_rejects_symlink_redirection:mkdir",
+      "tests/pass2/test_pass2_candidate_fragment.py:219:test_output_path_rejects_symlink_redirection:symlink_to",
+      "tests/pass2/test_pass2_candidate_fragment.py:229:test_atomic_writer_writes_only_validated_candidate_destination:root.mkdir",
+      "tests/pass2/test_pass2_candidate_fragment.py:242:test_fixed_trusted_input_loaders_reject_symlink_redirection:real.write_bytes",
+      "tests/pass2/test_pass2_candidate_fragment.py:244:test_fixed_trusted_input_loaders_reject_symlink_redirection:linked.symlink_to",
+      "tests/pass2/test_pass2_candidate_fragment.py:263:test_strict_json_rejects_duplicate_keys_and_nonfinite_numbers:path.write_bytes",
+      "tests/pass2/test_pass2_candidate_fragment.py:267:test_strict_json_rejects_duplicate_keys_and_nonfinite_numbers:path.unlink",
+      "tests/pass2/test_pass2_candidate_fragment.py:441:test_validator_does_not_import_builder_or_legacy_routes:replace",
+      "tests/pass2/test_pass2_candidate_fragment.py:448:test_validator_does_not_import_builder_or_legacy_routes:replace"
+    ],
+    "findings": 0,
+    "fixed_test_loader_call_sites": [],
+    "forbidden_import_fragments": [
+      "engain",
+      "godot",
+      "http",
+      "osp",
+      "pass3",
+      "socket"
+    ],
+    "import_statement_sha256": {
+      "tests/pass2/test_pass2_candidate_fragment.py": "6e3b1134fc605dfcae4b72e9a6cf50bbcfab45b61045669a954147ef2ada56d3",
+      "tools/pass2/trusted_pass2_candidate_builder.py": "71bceb9610cfd56fb273b44e54555e0b2649b8c867a5dcd274f7345242c7b53d",
+      "tools/pass2/validate_pass2_candidate_fragment.py": "a11b3445c6e92399cad4fa268933f065f0ab91194175357768b55fd9469a77be"
+    },
+    "inspected_implementation_sha256": {
+      "tests/pass2/test_pass2_candidate_fragment.py": "afdccb98bcdd7e0382eaf50316b14b287da28bb5634eca89439956fc439cef7e",
+      "tools/pass2/trusted_pass2_candidate_builder.py": "f18000b53fd92902fdf433d0a712b55b678efa2bf3ee1b41dde877e33390b275",
+      "tools/pass2/validate_pass2_candidate_fragment.py": "58f74e8be7c314416e389f85ba7057a2ade5c817181c88f29e07bff497aec0dd"
+    },
+    "observed_imports": [
+      "__future__",
+      "argparse",
+      "ast",
+      "collections",
+      "copy",
+      "hashlib",
+      "json",
+      "math",
+      "os",
+      "pathlib",
+      "pytest",
+      "re",
+      "stat",
+      "subprocess",
+      "sys",
+      "tools.pass2",
+      "typing"
+    ],
+    "protected_pass3_access": "read-and-hash plus git status/show only; never imported or executed",
+    "pytest_cache_provider_enabled": false,
+    "root_derivation_ast": [
+      "Subscript(value=Attribute(value=Call(func=Attribute(value=Call(func=Name(id='Path', ctx=Load()), args=[Name(id='__file__', ctx=Load())]), attr='resolve', ctx=Load())), attr='parents', ctx=Load()), slice=Constant(value=2), ctx=Load())"
+    ],
+    "subprocess_attribute_references": [
+      "tools/pass2/validate_pass2_candidate_fragment.py:860:_run_proof_command:subprocess.CompletedProcess",
+      "tools/pass2/validate_pass2_candidate_fragment.py:863:_run_proof_command:subprocess.run",
+      "tools/pass2/validate_pass2_candidate_fragment.py:867:_run_proof_command:subprocess.DEVNULL"
+    ],
+    "subprocess_call_sites": [
+      "tools/pass2/validate_pass2_candidate_fragment.py:863:_run_proof_command:subprocess.run"
+    ],
+    "trusted_test_import_root_policy": "ROOT is derived from test __file__; cwd is not used",
+    "trusted_test_import_root_sites": [
+      "tests/pass2/test_pass2_candidate_fragment.py:16:<module>:sys.path.insert"
+    ]
+  },
+  "lock_sha256": "57be4805e3006fd6993e7bb8c6a57e5c1148a9759cacc6b8ae73092512e54498",
+  "occurrence_count": 80,
+  "operational_candidate_sha256": "54a6857df31418a21d078e0e40e7b073a77f0d1e9ea5d3e7d592fde38953bea3",
+  "promotion_state": "proposal_only",
+  "proof_subprocesses": [
+    {
+      "command_sha256": "a8aa5499ec0adf53f83a8f27ee3202ac0e3b2d9f6570587e396c69e0b6b3c5d2",
+      "purpose": "builder",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "a8aa5499ec0adf53f83a8f27ee3202ac0e3b2d9f6570587e396c69e0b6b3c5d2",
+      "purpose": "builder",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "9a42f5ec201b747b4e30cb2a0e90fb20ee70c5acecbcbcab4ab099daeef7952b",
+      "purpose": "toxic_collect",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "f0c2caf0bba287d0b304d4157116502ba67c1814cdaa9c89f73bd3180fa33955",
+      "purpose": "toxic_run",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "b8872095f722d42446df7c129cdf9d5038b4e5d5e7a0a8bc1738904ce2e6697a",
+      "purpose": "git_head",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "9e11c0a18c7e4eb1587d15cd6aee192ae7bfedae31f454de277d729d1ee94435",
+      "purpose": "git_status",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "d1f4ac761028724b8625123341c7e59b6c97bb48bb0fb994a3c142b0b4ce832c",
+      "purpose": "git_show:tier3/mettaext/passroom/pass2_enhanced.py",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "932ab33c49aea93ec8b06fcf98e09b1459568280f15ffd86265e32e3c1f438a9",
+      "purpose": "git_show:tier3/mettaext/passroom/pass2_entity_filter.py",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "94ac1ca1aadb30b340e935913e29c2d3a1904264af7a7e51ea2b7845681a6926",
+      "purpose": "git_show:tier3/mettaext/passroom/pass2_event_builder.py",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "0269ffb3b354807428a5593c5ef36670b57fbd42704dff575ca2d694a3e6af12",
+      "purpose": "git_show:tier3/mettaext/passroom/pass3_merge.py",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "263f12fcdbf0ad3898ed1f0ef55345fd8cfa45aa2d50c6fa50dd7e7516afa2ee",
+      "purpose": "git_show:tier3/mettaext/pipeline_runner.py",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "b8872095f722d42446df7c129cdf9d5038b4e5d5e7a0a8bc1738904ce2e6697a",
+      "purpose": "workspace_git_head",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "acb2290dc45424bc31e0716187459e07b4e59f2d6133d5b3550f8eae2913f903",
+      "purpose": "workspace_git_status",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "76f2b0a0811ef73d31c9497cc2d77a7629df120c2871f8885111a012be52ed7d",
+      "purpose": "workspace_git_show:config/pass2/trusted_ticket1_upstream.lock.json",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "c9cf4209b56a10f0777964e2e36af8c684d3c1e501158e0794f2cb9902baca24",
+      "purpose": "workspace_git_show:contracts/mettaext-pass2-candidate-fragment-v0.1/README.md",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "a8767d3437d11d412088af08eaf50388b4676056c885ab2f13a7193b78308ea6",
+      "purpose": "workspace_git_show:contracts/mettaext-pass2-candidate-fragment-v0.1/mettaext.pass2_candidate_fragment.v0.1.schema.json",
+      "returncode": 0
+    },
+    {
+      "command_sha256": "d35be9e3646d10a6d4c5a454925809b0794b7e62b915d89b788f2bb8da0e4422",
+      "purpose": "workspace_git_show:contracts/mettaext-pass2-candidate-fragment-v0.1/mettaext.pass2_trusted_upstream.v0.1.schema.json",
+      "returncode": 0
+    }
+  ],
+  "protected_legacy": {
+    "commit": "a1deabf3a7a54626b2f3b237a6a0b5bef1d6a5e5",
+    "files": {
+      "tier3/mettaext/passroom/pass2_enhanced.py": "bac13295948a40119ac7a54651801bcc585d75c26bdae1a6c9200ce8b55e6899",
+      "tier3/mettaext/passroom/pass2_entity_filter.py": "b38cf2c1d35f0f72f9a01890642dc75d7c2782ece50c5f22aa3f6319f8a711e2",
+      "tier3/mettaext/passroom/pass2_event_builder.py": "afc665d5b27f0cb4e19e025f366a01ecc27aa6cd8dd34789b071369032d2bb0f",
+      "tier3/mettaext/passroom/pass3_merge.py": "9e8d44003ca6014322e0389f2d1da84d3080a8dad35e8fd571e9647a19a9bbbd",
+      "tier3/mettaext/pipeline_runner.py": "16ccdf134fa95a4f70946ba2208214123d695fa567ba2d2491558e6306796054"
+    },
+    "repository": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn",
+    "unchanged": true
+  },
+  "protected_workspace": {
+    "commit": "3bb9b85be7949b299ff12ab67fffe246363a1581",
+    "files": {
+      "config/pass2/trusted_ticket1_upstream.lock.json": "57be4805e3006fd6993e7bb8c6a57e5c1148a9759cacc6b8ae73092512e54498",
+      "contracts/mettaext-pass2-candidate-fragment-v0.1/README.md": "1d01aa8c6faf2c23db58e9b1742cece70bc04e3e8574958151e87b091a51d1ce",
+      "contracts/mettaext-pass2-candidate-fragment-v0.1/mettaext.pass2_candidate_fragment.v0.1.schema.json": "47bab3b745ad7f135aae8b529c4a79d5bce71693a006e0c088b10d6d4a1e0d9c",
+      "contracts/mettaext-pass2-candidate-fragment-v0.1/mettaext.pass2_trusted_upstream.v0.1.schema.json": "c072ba3e7ed739fd0a1f06710d60d9c360a5940e10b82a370da23a78d070151d"
+    },
+    "repository": "/mnt/data-drive/ob-scene-workspace",
+    "unchanged": true
+  },
+  "receipt_contract": "mettaext.pass2_validation_receipt.v0.1",
+  "receipt_hash": "225bfe2bca505fdd09ce131568600e4497ced325b60f5be127cda08cd67c1ba2",
+  "ticket": "mettaext-pass2-candidate-fragment-v0.1",
+  "ticket1_receipt": {
+    "receipt_contract": "mettaext.ticket_validation_receipt.v0.1",
+    "receipt_file_sha256": "46e477869e3849591c5bbf04bae41400c3dcab5974c142e444626c9960e16763",
+    "receipt_hash": "901bea232c182d78f79e4af80e3f56f0077808c2d7ecdd58c76ce70928960893"
+  },
+  "ticket2_artifacts": {
+    "builder": {
+      "path": "tools/pass2/trusted_pass2_candidate_builder.py",
+      "sha256": "f18000b53fd92902fdf433d0a712b55b678efa2bf3ee1b41dde877e33390b275"
+    },
+    "toxic_tests": {
+      "path": "tests/pass2/test_pass2_candidate_fragment.py",
+      "sha256": "afdccb98bcdd7e0382eaf50316b14b287da28bb5634eca89439956fc439cef7e"
+    },
+    "validator": {
+      "path": "tools/pass2/validate_pass2_candidate_fragment.py",
+      "sha256": "58f74e8be7c314416e389f85ba7057a2ade5c817181c88f29e07bff497aec0dd"
+    }
+  },
+  "toxic_tests": {
+    "collected": 63,
+    "collection_stdout_sha256": "c2c28a900f32a89a9d3962deb3de5029b327f3038b9225ede69583c337797329",
+    "passed": 63,
+    "pinned_node_ids": [
+      "tests/pass2/test_pass2_candidate_fragment.py::test_ticket2_implementation_paths_begin_red",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_repository_root_is_derived_from_code_location_not_cwd_or_environment",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_verifies_fixed_ticket1_chain_and_all_eight_artifacts",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_creates_one_unknown_candidate_per_distinct_surface_in_first_occurrence_order",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_groups_every_exact_surface_and_preserves_source_order",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_candidate_ids_bind_full_canonical_body_sha256",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_is_byte_deterministic_and_accounts_for_all_witnesses",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_source_contains_no_legacy_pass3_world_rules_or_authority_wiring",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_builder_cli_accepts_only_candidate_output_path",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_output_path_rejects_absolute_traversal_and_non_candidate_paths",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_output_path_rejects_symlink_redirection",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_atomic_writer_writes_only_validated_candidate_destination",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_fixed_trusted_input_loaders_reject_symlink_redirection",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_strict_json_rejects_duplicate_keys_and_nonfinite_numbers",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_lock_rejects_missing_malformed_altered_or_extra_fields",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_receipt_rejects_altered_file_bytes_and_incorrect_canonical_hash",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_altered_pinned_artifact_is_rejected",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_validator_accepts_builder_fragment_and_replays_complete_partition",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-fabricated|unknown]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-duplicate]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-more than one|duplicate]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-surface]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-omitted|partition|occurrence|witness]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-candidate|duplicate]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-candidate count]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-occurrence count]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-ordering]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-witness.*order]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-rationale]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-confidence]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-confidence|integer]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-proposed kind]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-candidate ID0]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_candidate_toxics_fail_closed[<lambda>-candidate ID1]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recomputed_id_over_wrong_body_is_rejected",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_same_digest_for_different_canonical_bodies_is_rejected",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[accepted]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[acceptance]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[present]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[presence]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[admitted]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[runtime_admitted]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[spawn]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[spawnable]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[render]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[renderable]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[execution]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[executable]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[canon]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[canonical_truth]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[promotion]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[promoted]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[osp]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[runtime]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[dispatch]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_recursive_authority_claims_are_rejected[world_rules]",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_unknown_extra_fields_are_closed_world_rejected",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_upstream_metadata_must_equal_trusted_material",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_validator_does_not_import_builder_or_legacy_routes",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_fixture_and_output_mismatch_is_rejected",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_attempted_trust_anchor_override_is_not_a_cli_capability",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_declared_ticket2_test_total_matches_collected_suite",
+      "tests/pass2/test_pass2_candidate_fragment.py::test_committed_fixture_and_operational_output_are_independently_valid_and_identical"
+    ],
+    "repository_tree_after": {
+      "entry_count": 163,
+      "sha256": "63ba4b9e00121cf74ec8858a515a9e444972809307469566641d2e8f506f9ba4"
+    },
+    "repository_tree_before": {
+      "entry_count": 163,
+      "sha256": "63ba4b9e00121cf74ec8858a515a9e444972809307469566641d2e8f506f9ba4"
+    },
+    "repository_tree_unchanged": true,
+    "returncode": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_sha256": "9a74c0375f64a35c67088c791470912c908d2acb0fd1c2b3d34902c7ae3892c1",
+    "subprocess_isolation": {
+      "cwd_import_precedence": false,
+      "environment_keys": [
+        "LANG",
+        "LC_ALL",
+        "PATH",
+        "PYTEST_DISABLE_PLUGIN_AUTOLOAD"
+      ],
+      "environment_mode": "explicit_allowlist",
+      "python_environment_ignored": true,
+      "python_flags": [
+        "-I",
+        "-B"
+      ],
+      "stdin": "DEVNULL",
+      "user_site_enabled": false
+    },
+    "test_file_sha256": "afdccb98bcdd7e0382eaf50316b14b287da28bb5634eca89439956fc439cef7e"
+  },
+  "upstream_artifacts": {
+    "builder": {
+      "path": "gates/build_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "f80f88e669c7c8bd70fc85f47ea7f23c029eacfb0fe82381d8ca136d23505150"
+    },
+    "closeout_report": {
+      "path": "evidence/mettaext-scene-source-witness-v0.1/TICKET-1-CLOSEOUT.md",
+      "sha256": "e483f3acc95d35d6190a3100c5a4be76298167eb02fe63b0fe54bc572f592062"
+    },
+    "contract_doctrine": {
+      "path": "contracts/mettaext-scene-source-witness-v0.1/README.md",
+      "sha256": "08b2ce1cf2ca2e444516564f50b43f489135011484aeb225eb3dbb11f80df142"
+    },
+    "fixture": {
+      "path": "fixtures/mettaext-scene-source-witness-v0.1/scene_01.source-witness.json",
+      "sha256": "a75d8ff68a8491566412355668e29e84d2bc5a5f146d6a8104e9e9dcfe6a6aee"
+    },
+    "pinned_source": {
+      "path": "/mnt/data-drive/test vault/book 01/chapter 001/scene_01/scene_01.md",
+      "sha256": "b649ece73f9ad052102d82d3fc54591b6fc1ec8c40b1c1dec5d510c86af49529"
+    },
+    "schema": {
+      "path": "contracts/mettaext-scene-source-witness-v0.1/mettaext.scene_source_witness.v0.1.schema.json",
+      "sha256": "0b18b8c5dccff4a4daf77459ef3a2c70d8032285dd1b763702603c505acd52d9"
+    },
+    "toxic_tests": {
+      "path": "tests/test_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "d8f49f6d8301ce7565f858e2b0256c0492c2933190bf255c9045ae314aa8ad15"
+    },
+    "validator": {
+      "path": "gates/validate_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "ebfb0870b096e0e82f1376669917afc0125fc791f52ce37f4d4667b1cbd6a783"
+    }
+  }
+}
