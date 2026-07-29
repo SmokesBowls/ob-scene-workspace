@@ -1,0 +1,13 @@
+{
+  "attempt": 2,
+  "model": "qwen3.5:9b",
+  "done_reason": "stop",
+  "elapsed_wall_seconds": 206.124,
+  "prompt_eval_count": 4047,
+  "eval_count": 2450,
+  "think_requested": false,
+  "thinking_field_present": false,
+  "temperature": 0,
+  "seed": 42,
+  "repair_error_count": 28
+}

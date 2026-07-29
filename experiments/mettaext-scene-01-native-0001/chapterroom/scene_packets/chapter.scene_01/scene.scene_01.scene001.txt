@@ -1,0 +1,38 @@
+@scene_id: scene.scene_01.scene001
+@chapter_id: chapter.scene_01
+@scene_index: 1
+@boundary_method: mechanical_word_chunk
+@authority_state: SCENE_BOUNDARY_MECHANICAL
+@authored_scene_boundaries_proven: false
+@boundary_start_line: 1
+@boundary_end_line: 28
+@contract: engain.scene_text_packet.v1
+---
+**Scene 01**
+"If you keep staring at the wall, it might actually start talking back," Kael said. He didn't look up from the potato he was peeling.
+
+The room smelled of damp earth and old wool. It was a small cottage with a leaking roof and a floor made of packed dirt. Outside, the village of Oakhaven sat in a state of permanent stillness. There were no monuments here. There were no legends. The most exciting event of the last decade had been the collapse of the grain silo, and even that had happened slowly.
+
+Elian leaned his head against the lime-washed stone. He was twenty-two, and he had spent every single one of those years within a three-mile radius of the town square. He worked at the tannery, scrubbing hides in a vat of pungent lye. Every day was a mirror of the one before. He knew exactly which floorboards creaked and exactly how many steps it took to reach the river.
+
+Kael tossed a potato skin into the fire. He was the only person in the village who didn't seem bothered by the silence. He moved with a casual laziness that bordered on a coma. For years, they had shared this same small room, eating the same bland porridge and watching the same gray clouds drift toward the mountains. They were the only two people in Oakhaven who felt the itch, though neither of them had ever dared to name it.
+
+"I heard the merchant from the coast talking about the Glass Coast," Elian said, his voice sounding loud in the small room. "He said the sand there is actually crushed diamonds. That the water is so clear you can see the bottom of the ocean from a boat."
+
+Kael stopped peeling. He looked at Elian with a sudden, sharp intensity. "The merchant is a liar. He's paid to sell us fancy salt and silk ribbons. There is no Glass Coast." He paused, his grip tightening on the knife. "But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit."
+
+A heavy thud echoed from the street outside. It was the sound of the village Elder’s staff hitting the cobblestones, signaling the evening census. In Oakhaven, the census wasn't for taxes; it was to ensure no one had wandered off into the woods. The Elder believed the world outside was a chaotic void that swallowed people whole. It was a philosophy that kept the village safe, and utterly suffocating.
+
+Elian looked at his hands. They were stained a permanent, sickly yellow from the tannery lye. He imagined those hands touching something that wasn't a hide or a potato—something like a map, or a sword, or the railing of a ship. He didn't want to be a hero; he just wanted to be someone who didn't know exactly what tomorrow looked like.
+
+"We could just go," Elian whispered. "Before the census reaches the door. We could be halfway to the ridge by the time he realizes we're missing."
+
+Kael laughed, a short, dry sound. He looked at the door, then back at Elian. The laziness was gone, replaced by a restless energy that made him seem suddenly larger in the small room. He didn't ask if Elian was joking. He didn't ask about the risks. He simply stood up, leaving the half-peeled potato to roll across the dirt floor.
+
+The sound of the Elder’s staff grew louder, a rhythmic *thump-clack* that felt like a countdown. It was the sound of a life spent in a circle. Elian felt a surge of genuine panic, a sudden, sharp realization that if he didn't move now, he would be scrubbing hides for the next fifty years until he eventually became part of the dirt floor himself.
+
+He didn't pack a bag. There was nothing in the cottage worth taking except for a few rusted tools and some moldy blankets. He grabbed his coat and stepped toward the back window, the one that looked toward the mountains and the suffocating, silent woods. As he climbed onto the sill, he heard the Elder's staff stop directly outside their front door.
+
+"Elian? Kael?" the Elder called, his voice like dry parchment rubbing together.
+
+Kael didn't wait for the door to open. He leaped through the window with a surprising, athletic grace, landing in the damp mud with a heavy thud. Elian followed, his heart hammering against his ribs. They didn't look back at the cottage or the small, gray square of their existence.

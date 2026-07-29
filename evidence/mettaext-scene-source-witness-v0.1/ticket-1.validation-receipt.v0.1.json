@@ -1,0 +1,54 @@
+{
+  "authority": "validation_evidence",
+  "independent_review": {
+    "logic_errors": 0,
+    "security_concerns": 0,
+    "verdict": "PASS"
+  },
+  "pinned_artifacts": {
+    "builder": {
+      "path": "gates/build_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "f80f88e669c7c8bd70fc85f47ea7f23c029eacfb0fe82381d8ca136d23505150"
+    },
+    "closeout_report": {
+      "path": "evidence/mettaext-scene-source-witness-v0.1/TICKET-1-CLOSEOUT.md",
+      "sha256": "e483f3acc95d35d6190a3100c5a4be76298167eb02fe63b0fe54bc572f592062"
+    },
+    "contract_doctrine": {
+      "path": "contracts/mettaext-scene-source-witness-v0.1/README.md",
+      "sha256": "08b2ce1cf2ca2e444516564f50b43f489135011484aeb225eb3dbb11f80df142"
+    },
+    "fixture": {
+      "path": "fixtures/mettaext-scene-source-witness-v0.1/scene_01.source-witness.json",
+      "sha256": "a75d8ff68a8491566412355668e29e84d2bc5a5f146d6a8104e9e9dcfe6a6aee"
+    },
+    "pinned_source": {
+      "path": "/mnt/data-drive/test vault/book 01/chapter 001/scene_01/scene_01.md",
+      "sha256": "b649ece73f9ad052102d82d3fc54591b6fc1ec8c40b1c1dec5d510c86af49529"
+    },
+    "schema": {
+      "path": "contracts/mettaext-scene-source-witness-v0.1/mettaext.scene_source_witness.v0.1.schema.json",
+      "sha256": "0b18b8c5dccff4a4daf77459ef3a2c70d8032285dd1b763702603c505acd52d9"
+    },
+    "toxic_tests": {
+      "path": "tests/test_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "d8f49f6d8301ce7565f858e2b0256c0492c2933190bf255c9045ae314aa8ad15"
+    },
+    "validator": {
+      "path": "gates/validate_mettaext_scene_source_witness_v0_1.py",
+      "sha256": "ebfb0870b096e0e82f1376669917afc0125fc791f52ce37f4d4667b1cbd6a783"
+    }
+  },
+  "promotion_state": "evidence_only",
+  "receipt_contract": "mettaext.ticket_validation_receipt.v0.1",
+  "receipt_hash": "901bea232c182d78f79e4af80e3f56f0077808c2d7ecdd58c76ce70928960893",
+  "receipt_hash_algorithm": "sha256",
+  "receipt_hash_canonicalization": "utf8-json-sort-keys-compact-excluding-receipt_hash",
+  "reviewed_contract": "mettaext.scene_source_witness.v0.1",
+  "ticket": "mettaext-scene-source-witness-v0.1",
+  "toxic_tests": {
+    "command": "python -m pytest -q tests/test_mettaext_scene_source_witness_v0_1.py",
+    "passed": 64
+  },
+  "validation_date": "2026-07-22T17:10:55-07:00"
+}

@@ -1,0 +1,19 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1784715560
+main.gd::GDScript::3991004641703158097::1784714741::0::1::::<>SceneTree<><>0<>0<><>::
+osp_loader.gd::GDScript::2048325703455096653::1784715661::0::1::::<>RefCounted<><>0<>0<><>::
+README.md::TextFile::-1::1784715548::0::1::::<><><>0<>0<><>::
+::res://sample/::1784715450
+::res://sample/Mini Arena/::1784715450
+::res://sample/Mini Arena/Models/::1784715450
+::res://sample/Mini Arena/Models/GLB format/::1784715564
+banner.glb::PackedScene::3556974511986678439::1773305472::1784715564::1::::<><><>0<>0<>cc1521fa96fb8a639e01699b7bcb8f12<>res://.godot/imported/banner.glb-3ddda78a0b6fd9a1f4e0a792f50eb3bc.scn::uid://b26esyetp45oo::::res://sample/Mini Arena/Models/GLB format/colormap.tres
+bricks.glb::PackedScene::8272324964555866392::1773305472::1784715564::1::::<><><>0<>0<>9830dfeab2a1ffa44bb55eb724eb9ce4<>res://.godot/imported/bricks.glb-b90bcbf6332c905d1383f385b6027b1a.scn::uid://b26esyetp45oo::::res://sample/Mini Arena/Models/GLB format/colormap.tres
+colormap.tres::StandardMaterial3D::4345791452181296666::1773305472::0::1::::<><><>0<>0<><>::uid://baixwudg5xon8::::res://sample/Mini Arena/Models/GLB format/Textures/colormap.png
+column.glb::PackedScene::2423663177691182830::1773305472::1784715564::1::::<><><>0<>0<>04d05c2bec174f2895a497e10a936515<>res://.godot/imported/column.glb-c956725922efb49ac9375527293d06e4.scn::uid://b26esyetp45oo::::res://sample/Mini Arena/Models/GLB format/colormap.tres
+statue.glb::PackedScene::936830801375850552::1773305472::1784715564::1::::<><><>0<>0<>31e89b047682cff46cceaf6a40b03f21<>res://.godot/imported/statue.glb-7b25102e38c6873c893fc6f5caacf011.scn::uid://b26esyetp45oo::::res://sample/Mini Arena/Models/GLB format/colormap.tres
+tree.glb::PackedScene::421657323432963150::1773305472::1784715564::1::::<><><>0<>0<>d82f2f5ec0f273b4304633cc761fcad3<>res://.godot/imported/tree.glb-61e7eade82b1315ecd925ca7e94fe2de.scn::uid://b26esyetp45oo::::res://sample/Mini Arena/Models/GLB format/colormap.tres
+::res://sample/Mini Arena/Models/GLB format/Textures/::1784715564
+colormap.png::CompressedTexture2D::2404372539440155051::1773305472::1784715564::1::::<><><>0<>0<>1f456665cfd428b4bd8200f269d9024c<>res://.godot/imported/colormap.png-31b00553903a3328299ec0f15983bf9f.ctex::
+::res://scenes/::1784715450
+main-environment.tres::Environment::5683112388667118029::1773305472::0::1::::<><><>0<>0<><>::

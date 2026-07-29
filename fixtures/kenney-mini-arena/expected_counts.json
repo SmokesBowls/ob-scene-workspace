@@ -1,0 +1,13 @@
+{
+  "scene_roots": 1,
+  "asset_instances": 6,
+  "unique_asset_identities": 5,
+  "tree_instances": 2,
+  "cameras": 1,
+  "directional_lights": 1,
+  "environments": 1,
+  "generated_primitives": 1,
+  "attached_scripts": 0,
+  "required_runtime_services": 0,
+  "normalized_sha256": "102f450e52e32cae3ec320aad918c51d22254353acef03ff0265cdc3715a7589"
+}

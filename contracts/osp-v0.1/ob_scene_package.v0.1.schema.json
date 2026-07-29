@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ob-scene.local/contracts/osp-v0.1/ob_scene_package.v0.1.schema.json",
+  "title": "Ob-Scene Package v0.1",
+  "description": "Narrow engine-neutral scene package proven by the frozen Kenney Mini Arena fixture.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "osp_version",
+    "package_id",
+    "coordinate_system",
+    "resources",
+    "scene",
+    "attached_scripts",
+    "required_runtime_services"
+  ],
+  "properties": {
+    "osp_version": {"const": "0.1"},
+    "package_id": {"$ref": "#/$defs/id"},
+    "coordinate_system": {"$ref": "#/$defs/coordinate_system"},
+    "resources": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/resource"}
+    },
+    "scene": {"$ref": "#/$defs/scene"},
+    "attached_scripts": {
+      "type": "array",
+      "maxItems": 0,
+      "items": {"$ref": "#/$defs/id"}
+    },
+    "required_runtime_services": {
+      "type": "array",
+      "maxItems": 0,
+      "items": {"$ref": "#/$defs/id"}
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*$",
+      "minLength": 1
+    },
+    "finite_number": {"type": "number"},
+    "vec3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {"$ref": "#/$defs/finite_number"}
+    },
+    "color4": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1.0
+      }
+    },
+    "rotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["representation", "order", "degrees"],
+      "properties": {
+        "representation": {"const": "euler_degrees"},
+        "order": {"const": "YXZ"},
+        "degrees": {"$ref": "#/$defs/vec3"}
+      }
+    },
+    "transform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["position", "rotation", "scale"],
+      "properties": {
+        "position": {"$ref": "#/$defs/vec3"},
+        "rotation": {"$ref": "#/$defs/rotation"},
+        "scale": {"$ref": "#/$defs/vec3"}
+      }
+    },
+    "coordinate_system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["handedness", "up_axis", "forward_axis", "linear_unit", "angle_unit", "transform_convention"],
+      "properties": {
+        "handedness": {"enum": ["right", "left"]},
+        "up_axis": {"enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"]},
+        "forward_axis": {"enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"]},
+        "linear_unit": {"enum": ["meter"]},
+        "angle_unit": {"enum": ["degree"]},
+        "transform_convention": {"$ref": "#/$defs/transform_convention"}
+      }
+    },
+    "transform_convention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["vector_convention", "euler_interpretation", "local_matrix_equation", "global_matrix_equation"],
+      "properties": {
+        "vector_convention": {"const": "column"},
+        "euler_interpretation": {"const": "intrinsic"},
+        "local_matrix_equation": {"const": "T*R_Y*R_X*R_Z*S"},
+        "global_matrix_equation": {"const": "M_parent*M_local"}
+      }
+    },
+    "resource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "uri", "dependencies"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"enum": ["model", "material", "environment"]},
+        "uri": {"type": "string", "minLength": 1},
+        "dependencies": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/id"}
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "root", "nodes"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "root": {"$ref": "#/$defs/root"},
+        "nodes": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/node"}
+        }
+      }
+    },
+    "root": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "role", "transform", "visible"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "role": {"const": "scene_root"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"}
+      }
+    },
+    "node_base_properties": {
+      "type": "object",
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"}
+      }
+    },
+    "group_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "parent_id", "transform", "visible", "role"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "group"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "role": {"type": "string", "minLength": 1}
+      }
+    },
+    "asset_instance_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "kind", "parent_id", "transform", "visible", "resource_id",
+        "material_binding_id", "material_override_id"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "asset_instance"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "resource_id": {"$ref": "#/$defs/id"},
+        "material_binding_id": {"$ref": "#/$defs/id"},
+        "material_override_id": {
+          "oneOf": [
+            {"type": "null"},
+            {"$ref": "#/$defs/id"}
+          ]
+        }
+      }
+    },
+    "collision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "layer", "mask"],
+      "properties": {
+        "enabled": {"const": false},
+        "layer": {"type": "integer", "minimum": 0},
+        "mask": {"type": "integer", "minimum": 0}
+      }
+    },
+    "primitive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "dimensions", "collision", "material_binding_id"],
+      "properties": {
+        "kind": {"const": "box"},
+        "dimensions": {"$ref": "#/$defs/vec3"},
+        "collision": {"$ref": "#/$defs/collision"},
+        "material_binding_id": {
+          "oneOf": [
+            {"type": "null"},
+            {"$ref": "#/$defs/id"}
+          ]
+        }
+      }
+    },
+    "primitive_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "parent_id", "transform", "visible", "role", "primitive"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "primitive"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "role": {"const": "floor"},
+        "primitive": {"$ref": "#/$defs/primitive"}
+      }
+    },
+    "camera": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "projection", "fov_degrees", "near", "far", "cull_mask",
+        "activation", "environment_binding_id"
+      ],
+      "properties": {
+        "projection": {"const": "perspective"},
+        "fov_degrees": {"type": "number", "exclusiveMinimum": 0.0, "exclusiveMaximum": 180.0},
+        "near": {"type": "number", "exclusiveMinimum": 0.0},
+        "far": {"type": "number", "exclusiveMinimum": 0.0},
+        "cull_mask": {"type": "integer", "minimum": 0},
+        "activation": {"enum": ["primary", "inactive"]},
+        "environment_binding_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "camera_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "parent_id", "transform", "visible", "camera"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "camera"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "camera": {"$ref": "#/$defs/camera"}
+      }
+    },
+    "shadow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "opacity"],
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "opacity": {"type": "number", "minimum": 0.0, "maximum": 1.0}
+      }
+    },
+    "directional_light": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["color", "energy", "indirect_energy", "shadow", "cull_mask"],
+      "properties": {
+        "color": {"$ref": "#/$defs/color4"},
+        "energy": {"type": "number", "minimum": 0.0},
+        "indirect_energy": {"type": "number", "minimum": 0.0},
+        "shadow": {"$ref": "#/$defs/shadow"},
+        "cull_mask": {"type": "integer", "minimum": 0}
+      }
+    },
+    "directional_light_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "parent_id", "transform", "visible", "light"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "directional_light"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "light": {"$ref": "#/$defs/directional_light"}
+      }
+    },
+    "environment_binding_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "parent_id", "transform", "visible", "resource_id"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "kind": {"const": "environment_binding"},
+        "parent_id": {"$ref": "#/$defs/id"},
+        "transform": {"$ref": "#/$defs/transform"},
+        "visible": {"type": "boolean"},
+        "resource_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "node": {
+      "oneOf": [
+        {"$ref": "#/$defs/group_node"},
+        {"$ref": "#/$defs/asset_instance_node"},
+        {"$ref": "#/$defs/primitive_node"},
+        {"$ref": "#/$defs/camera_node"},
+        {"$ref": "#/$defs/directional_light_node"},
+        {"$ref": "#/$defs/environment_binding_node"}
+      ]
+    }
+  }
+}

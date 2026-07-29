@@ -1,0 +1,346 @@
+{
+  "type": "scene",
+  "id": "scene_01",
+  "source_files": {
+    "pass1": "out_pass1_scene_01.txt",
+    "pass2": "out_pass2_scene_01.metta"
+  },
+  "segments": [
+    {
+      "line": 1,
+      "type": "internal_monologue",
+      "text": "\"*Scene 01*\""
+    },
+    {
+      "line": 2,
+      "type": "dialogue",
+      "text": "\"If you keep staring at the wall, it might actually start talking back,\"",
+      "speaker": "Kael"
+    },
+    {
+      "line": 3,
+      "type": "blank"
+    },
+    {
+      "line": 4,
+      "type": "narration",
+      "text": "The room smelled of damp earth and old wool."
+    },
+    {
+      "line": 5,
+      "type": "narration",
+      "text": "It was a small cottage with a leaking roof and a floor made of packed dirt."
+    },
+    {
+      "line": 6,
+      "type": "narration",
+      "text": "Outside, the village of Oakhaven sat in a state of permanent stillness."
+    },
+    {
+      "line": 7,
+      "type": "narration",
+      "text": "There were no monuments here."
+    },
+    {
+      "line": 8,
+      "type": "narration",
+      "text": "There were no legends."
+    },
+    {
+      "line": 9,
+      "type": "narration",
+      "text": "The most exciting event of the last decade had been the collapse of the grain silo, and even that had happened slowly."
+    },
+    {
+      "line": 10,
+      "type": "blank"
+    },
+    {
+      "line": 11,
+      "type": "narration",
+      "text": "Elian leaned his head against the lime-washed stone."
+    },
+    {
+      "line": 12,
+      "type": "narration",
+      "text": "He was twenty-two, and he had spent every single one of those years within a three-mile radius of the town square."
+    },
+    {
+      "line": 13,
+      "type": "narration",
+      "text": "He worked at the tannery, scrubbing hides in a vat of pungent lye."
+    },
+    {
+      "line": 14,
+      "type": "narration",
+      "text": "Every day was a mirror of the one before."
+    },
+    {
+      "line": 15,
+      "type": "narration",
+      "text": "He knew exactly which floorboards creaked and exactly how many steps it took to reach the river."
+    },
+    {
+      "line": 16,
+      "type": "blank"
+    },
+    {
+      "line": 17,
+      "type": "narration",
+      "text": "Kael tossed a potato skin into the fire."
+    },
+    {
+      "line": 18,
+      "type": "narration",
+      "text": "He was the only person in the village who didn't seem bothered by the silence."
+    },
+    {
+      "line": 19,
+      "type": "narration",
+      "text": "He moved with a casual laziness that bordered on a coma."
+    },
+    {
+      "line": 20,
+      "type": "narration",
+      "text": "For years, they had shared this same small room, eating the same bland porridge and watching the same gray clouds drift toward the mountains."
+    },
+    {
+      "line": 21,
+      "type": "narration",
+      "text": "They were the only two people in Oakhaven who felt the itch, though neither of them had ever dared to name it."
+    },
+    {
+      "line": 22,
+      "type": "blank"
+    },
+    {
+      "line": 23,
+      "type": "dialogue",
+      "text": "\"I heard the merchant from the coast talking about the Glass Coast,\"",
+      "speaker": "Elian"
+    },
+    {
+      "line": 24,
+      "type": "blank"
+    },
+    {
+      "line": 25,
+      "type": "narration",
+      "text": "Kael stopped peeling."
+    },
+    {
+      "line": 26,
+      "type": "narration",
+      "text": "He looked at Elian with a sudden, sharp intensity."
+    },
+    {
+      "line": 27,
+      "type": "narration",
+      "text": "\"The merchant is a liar."
+    },
+    {
+      "line": 28,
+      "type": "narration",
+      "text": "He's paid to sell us fancy salt and silk ribbons."
+    },
+    {
+      "line": 29,
+      "type": "narration",
+      "text": "There is no Glass Coast.\" He paused, his grip tightening on the knife."
+    },
+    {
+      "line": 30,
+      "type": "narration",
+      "text": "\"But if there were..."
+    },
+    {
+      "line": 31,
+      "type": "narration",
+      "text": "I bet the air would actually feel like it had something in it."
+    },
+    {
+      "line": 32,
+      "type": "narration",
+      "text": "Not just dust and sheep shit.\""
+    },
+    {
+      "line": 33,
+      "type": "blank"
+    },
+    {
+      "line": 34,
+      "type": "narration",
+      "text": "A heavy thud echoed from the street outside."
+    },
+    {
+      "line": 35,
+      "type": "narration",
+      "text": "It was the sound of the village Elder’s staff hitting the cobblestones, signaling the evening census."
+    },
+    {
+      "line": 36,
+      "type": "narration",
+      "text": "In Oakhaven, the census wasn't for taxes; it was to ensure no one had wandered off into the woods."
+    },
+    {
+      "line": 37,
+      "type": "narration",
+      "text": "The Elder believed the world outside was a chaotic void that swallowed people whole."
+    },
+    {
+      "line": 38,
+      "type": "narration",
+      "text": "It was a philosophy that kept the village safe, and utterly suffocating."
+    },
+    {
+      "line": 39,
+      "type": "blank"
+    },
+    {
+      "line": 40,
+      "type": "narration",
+      "text": "Elian looked at his hands."
+    },
+    {
+      "line": 41,
+      "type": "narration",
+      "text": "They were stained a permanent, sickly yellow from the tannery lye."
+    },
+    {
+      "line": 42,
+      "type": "narration",
+      "text": "He imagined those hands touching something that wasn't a hide or a potato—something like a map, or a sword, or the railing of a ship."
+    },
+    {
+      "line": 43,
+      "type": "narration",
+      "text": "He didn't want to be a hero; he just wanted to be someone who didn't know exactly what tomorrow looked like."
+    },
+    {
+      "line": 44,
+      "type": "blank"
+    },
+    {
+      "line": 45,
+      "type": "dialogue",
+      "text": "\"We could just go,\"",
+      "speaker": "Elian"
+    },
+    {
+      "line": 46,
+      "type": "blank"
+    },
+    {
+      "line": 47,
+      "type": "narration",
+      "text": "Kael laughed, a short, dry sound."
+    },
+    {
+      "line": 48,
+      "type": "narration",
+      "text": "He looked at the door, then back at Elian."
+    },
+    {
+      "line": 49,
+      "type": "narration",
+      "text": "The laziness was gone, replaced by a restless energy that made him seem suddenly larger in the small room."
+    },
+    {
+      "line": 50,
+      "type": "narration",
+      "text": "He didn't ask if Elian was joking."
+    },
+    {
+      "line": 51,
+      "type": "narration",
+      "text": "He didn't ask about the risks."
+    },
+    {
+      "line": 52,
+      "type": "narration",
+      "text": "He simply stood up, leaving the half-peeled potato to roll across the dirt floor."
+    },
+    {
+      "line": 53,
+      "type": "blank"
+    },
+    {
+      "line": 54,
+      "type": "narration",
+      "text": "The sound of the Elder’s staff grew louder, a rhythmic *thump-clack* that felt like a countdown."
+    },
+    {
+      "line": 55,
+      "type": "narration",
+      "text": "It was the sound of a life spent in a circle."
+    },
+    {
+      "line": 56,
+      "type": "narration",
+      "text": "Elian felt a surge of genuine panic, a sudden, sharp realization that if he didn't move now, he would be scrubbing hides for the next fifty years until he eventually became part of the dirt floor himself."
+    },
+    {
+      "line": 57,
+      "type": "blank"
+    },
+    {
+      "line": 58,
+      "type": "narration",
+      "text": "He didn't pack a bag."
+    },
+    {
+      "line": 59,
+      "type": "narration",
+      "text": "There was nothing in the cottage worth taking except for a few rusted tools and some moldy blankets."
+    },
+    {
+      "line": 60,
+      "type": "narration",
+      "text": "He grabbed his coat and stepped toward the back window, the one that looked toward the mountains and the suffocating, silent woods."
+    },
+    {
+      "line": 61,
+      "type": "narration",
+      "text": "As he climbed onto the sill, he heard the Elder's staff stop directly outside their front door."
+    },
+    {
+      "line": 62,
+      "type": "blank"
+    },
+    {
+      "line": 63,
+      "type": "dialogue",
+      "text": "\"Elian? Kael?\"",
+      "speaker": "unknown"
+    },
+    {
+      "line": 64,
+      "type": "narration",
+      "text": "the Elder called, his voice like dry parchment rubbing together."
+    },
+    {
+      "line": 65,
+      "type": "blank"
+    },
+    {
+      "line": 66,
+      "type": "narration",
+      "text": "Kael didn't wait for the door to open."
+    },
+    {
+      "line": 67,
+      "type": "narration",
+      "text": "He leaped through the window with a surprising, athletic grace, landing in the damp mud with a heavy thud."
+    },
+    {
+      "line": 68,
+      "type": "narration",
+      "text": "Elian followed, his heart hammering against his ribs."
+    },
+    {
+      "line": 69,
+      "type": "narration",
+      "text": "They didn't look back at the cottage or the small, gray square of their existence."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_valid": true,
+  "semantic_valid": false,
+  "error_count": 16,
+  "errors": [
+    "locations[1].evidence_quotes[0]: not an exact contiguous source substring: '...within a three-mile radius of the town square.'",
+    "locations[2].evidence_quotes[0]: not an exact contiguous source substring: '...exactly how many steps it took to reach the river.'",
+    "objects[0].evidence_quotes[0]: not an exact contiguous source substring: '...from the potato he was peeling.'",
+    "actions[0].evidence_quote: not an exact contiguous source substring: '...from the potato he was peeling.'",
+    "actions[4].evidence_quote: not an exact contiguous source substring: '\"The merchant is a liar. He\\'s paid to sell us fancy salt and silk ribbons. There is no Glass Coast.\" ... \"But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit.'",
+    "actions[6].evidence_quote: not an exact contiguous source substring: '...simply stood up, leaving the half-peeled potato to roll across the dirt floor.'",
+    "state.changes[0].evidence_quote: not an exact contiguous source substring: '...replaced by a restless energy that made him seem suddenly larger in the small room.'",
+    "state.changes[1].evidence_quote: not an exact contiguous source substring: '...landing in the damp mud with a heavy thud.'",
+    "dialogue[0].text: not an exact source substring: '\"If you keep staring at the wall, it might actually start talking back\"'",
+    "dialogue[0].text: includes quotation marks",
+    "dialogue[1].text: includes quotation marks",
+    "dialogue[2].text: includes quotation marks",
+    "dialogue[3].text: not an exact source substring: '\"The merchant is a liar. He\\'s paid to sell us fancy salt and silk ribbons. There is no Glass Coast.\" \"But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit.'",
+    "dialogue[3].text: includes quotation marks",
+    "dialogue[4].text: includes quotation marks",
+    "dialogue completeness: source has 8 quoted spans; candidate has 5 records"
+  ],
+  "source_quoted_spans": [
+    "If you keep staring at the wall, it might actually start talking back,",
+    "I heard the merchant from the coast talking about the Glass Coast,",
+    "He said the sand there is actually crushed diamonds. That the water is so clear you can see the bottom of the ocean from a boat.",
+    "The merchant is a liar. He's paid to sell us fancy salt and silk ribbons. There is no Glass Coast.",
+    "But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit.",
+    "We could just go,",
+    "Before the census reaches the door. We could be halfway to the ridge by the time he realizes we're missing.",
+    "Elian? Kael?"
+  ]
+}

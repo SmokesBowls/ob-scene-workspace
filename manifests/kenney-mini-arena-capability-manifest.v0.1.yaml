@@ -1,0 +1,537 @@
+manifest:
+  id: ob_scene.kenney_mini_arena.capability_manifest
+  version: "0.1.0"
+  status: contract_discovery
+  authority: observational_non_canonical
+  created: "2026-07-21"
+  purpose: >-
+    Translate frozen donor-scene evidence into the minimum engine-neutral
+    capabilities that the first Ob-Scene contract must be able to express.
+  non_goals:
+    - define the final .osp schema
+    - authorize component wiring
+    - settle unresolved ownership
+    - make Godot node classes canonical Ob-Scene vocabulary
+    - define gameplay, dialogue, quests, inventory, or generalized terrain
+
+source_fixture:
+  name: Kenney Starter Kit Basic Scene / Mini Arena
+  phase: frozen_reference
+  preserved_zip:
+    path: /home/mytruelove/Downloads/Starter-Kit-Basic-Scene-main.zip
+    size_bytes: 526851
+    sha256: 90053a01db2fb45b2856598936cb2d4d8f3b4ee91cbfe2696ec60a1adc7f7357
+  extracted_obsidian_vault: /mnt/data-drive/kenny
+  godot_version: 4.6.1.stable.official.14d19694e
+  scene: res://scenes/main.tscn
+  evidence:
+    probe_output: evidence/kenney-mini-arena/assembled-scene-probe.godot-4.6.1.txt
+    probe_output_sha256: 3f73cf09c76b79115e35d43c5a30c9fc9b69fa59845127342b4cc8285138d3d8
+    evidence_readme: evidence/kenney-mini-arena/README.md
+    inspector_sha256: b8031b4a763efec3e3ff4ee67413ff86cc505de80d2d58cdfc8d37fb5c74b309
+    scene_sha256: 446481faab6db8791860659433c1a642abc158e99313e4364f1f2cd6d7927aa3
+    environment_sha256: 985f31bd57a06bb25be774a0992b72077467a02d4eaf4a31b1eeda324193e098
+    project_sha256: 297a1e47dee0a7e19d462a56c45865c3d69ebab86bef8576b2927ed3150de862
+
+acceptance_assertions:
+  root_nodes: 1
+  root_type_observed: Node3D
+  instanced_assets_total: 6
+  unique_asset_sources: 5
+  tree_instances: 2
+  mesh_instances: 6
+  cameras: 1
+  directional_lights: 1
+  world_environments: 1
+  generated_floor_primitives: 1
+  attached_scripts: 0
+  project_autoloads: 0
+
+capabilities:
+  - id: CAP-SCENE-001
+    domain: scene_assembly
+    observed_fact:
+      kind: scene_root
+      node_path: /Main
+      godot_type: Node3D
+      source_scene: res://scenes/main.tscn
+      local_transform:
+        position: [0.0, 0.0, 0.0]
+        rotation_degrees: [0.0, 0.0, 0.0]
+        scale: [1.0, 1.0, 1.0]
+      visible: true
+    required_contract_expression:
+      requirements:
+        - stable scene identity
+        - engine-neutral root role or root node declaration
+        - explicit root transform
+        - explicit visibility
+      validation:
+        - exactly one root
+        - every declared child resolves to a parent beneath that root
+      godot_adapter_mapping: Node3D is an observed mapping, not canonical vocabulary
+    prospective_owner:
+      status: unresolved
+      declaration_candidate: Obsidian vault scene declaration
+      assembly_candidate: Ob-Scene compiler
+      routing_candidate: EngAInOS
+      validation_candidate: ZON and independent package validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-SCENE-002
+    domain: scene_assembly
+    observed_fact:
+      kind: hierarchy
+      direct_children:
+        - /Main/WorldEnvironment
+        - /Main/Floor
+        - /Main/View
+        - /Main/Sun
+        - /Main/Sample
+      nested_groups:
+        - parent: /Main/View
+          child: /Main/View/Camera
+        - parent: /Main/Sample
+          child_count: 6
+      total_node_types:
+        Node3D: 9
+        MeshInstance3D: 6
+        CSGBox3D: 1
+        Camera3D: 1
+        DirectionalLight3D: 1
+        WorldEnvironment: 1
+    required_contract_expression:
+      requirements:
+        - stable node or semantic element identities
+        - explicit parent identity
+        - deterministic child ordering policy
+        - declared role or adapter mapping for each element
+      validation:
+        - reject missing parents
+        - reject duplicate identities
+        - reject cycles
+    prospective_owner:
+      status: unresolved
+      hierarchy_declaration_candidate: Obsidian vault world-side scene declaration
+      spatial_relationship_candidate: Topologist
+      assembly_candidate: Ob-Scene compiler
+      validation_candidate: independent package validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-ASSET-001
+    domain: asset_identity_and_multiplicity
+    observed_fact:
+      kind: instanced_scene_resources
+      total_instances: 6
+      unique_sources: 5
+      sources:
+        - asset_identity: banner
+          source: res://sample/Mini Arena/Models/GLB format/banner.glb
+          count: 1
+        - asset_identity: column
+          source: res://sample/Mini Arena/Models/GLB format/column.glb
+          count: 1
+        - asset_identity: tree
+          source: res://sample/Mini Arena/Models/GLB format/tree.glb
+          count: 2
+        - asset_identity: bricks
+          source: res://sample/Mini Arena/Models/GLB format/bricks.glb
+          count: 1
+        - asset_identity: statue
+          source: res://sample/Mini Arena/Models/GLB format/statue.glb
+          count: 1
+    required_contract_expression:
+      requirements:
+        - engine-neutral asset identity
+        - resolvable source or package resource identity
+        - declared instance identity distinct from source identity
+        - explicit multiplicity
+        - deterministic resource-table entry
+      validation:
+        - every instance resolves exactly one asset source
+        - declared multiplicity matches emitted instances
+        - unresolved assets fail closed
+    prospective_owner:
+      status: prospective
+      identity_candidate: MrLore or a dedicated asset authority
+      resource_resolution_candidate: unresolved asset resolver
+      assembly_candidate: Ob-Scene compiler
+      routing_candidate: EngAInOS
+      validation_candidate: ZON and package resource validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-PLACEMENT-001
+    domain: placement_and_metrics
+    observed_fact:
+      kind: asset_instance_transforms
+      coordinate_observation: Godot Vector3 values from the frozen fixture
+      instances:
+        - instance_identity: banner_1
+          node_path: /Main/Sample/Banner
+          asset_identity: banner
+          position: [0.735318, 0.0, 0.295037]
+          rotation_degrees: [0.0, 19.99998, 0.0]
+          scale: [1.0, 1.0, 1.0]
+        - instance_identity: column_1
+          node_path: /Main/Sample/Column
+          asset_identity: column
+          position: [-0.264682, 0.0, 0.295037]
+          rotation_degrees: [0.0, 0.0, 0.0]
+          scale: [1.0, 1.0, 1.0]
+        - instance_identity: tree_1
+          node_path: /Main/Sample/Tree
+          asset_identity: tree
+          position: [-1.51468, 0.0, 0.295037]
+          rotation_degrees: [0.0, 0.0, 0.0]
+          scale: [1.0, 1.0, 1.0]
+        - instance_identity: tree_2
+          node_path: /Main/Sample/Tree (small)
+          asset_identity: tree
+          position: [-1.76468, 0.0, 0.795037]
+          rotation_degrees: [0.0, 45.0, 0.0]
+          scale: [0.799999, 0.8, 0.799999]
+        - instance_identity: bricks_1
+          node_path: /Main/Sample/Bricks
+          asset_identity: bricks
+          position: [-0.264682, 0.0, 1.54504]
+          rotation_degrees: [0.0, 0.0, 0.0]
+          scale: [1.0, 1.0, 1.0]
+        - instance_identity: statue_1
+          node_path: /Main/Sample/Statue
+          asset_identity: statue
+          position: [1.73532, 0.0, 0.295037]
+          rotation_degrees: [0.0, 0.0, 0.0]
+          scale: [1.0, 1.0, 1.0]
+    required_contract_expression:
+      requirements:
+        - explicit coordinate system and axis convention
+        - explicit units
+        - local position, orientation, and scale
+        - stable parent identity
+        - deterministic transform composition rule
+      derived_output:
+        - global transform may be compiler- or validator-derived
+        - derived global transform must not silently replace authored local placement
+      validation:
+        - finite numeric values only
+        - nonambiguous rotation representation
+        - deterministic parent-to-child composition
+    prospective_owner:
+      status: prospective
+      placement_candidate: Topologist
+      measurement_candidate: Cartographer
+      authored_source_candidate: Obsidian vault world-side declaration
+      assembly_candidate: Ob-Scene compiler
+      validation_candidate: independent spatial validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RENDER-001
+    domain: mesh_and_materials
+    observed_fact:
+      kind: renderable_instances
+      mesh_instances: 6
+      surfaces_per_mesh: 1
+      material_override_count: 0
+      shared_surface_material: res://sample/Mini Arena/Models/GLB format/colormap.tres
+      material_class_observed: StandardMaterial3D
+      shared_by_mesh_instances: 6
+      dependency_note: >-
+        colormap.tres is reached through imported GLB resources rather than listed
+        as a direct dependency of main.tscn.
+    required_contract_expression:
+      requirements:
+        - renderable or mesh resource identity
+        - surface count or surface-binding declarations where required
+        - source material identity
+        - explicit material override field, including null or none
+        - shared-resource identity and reuse semantics
+        - transitive dependency closure
+      validation:
+        - every material binding resolves
+        - shared identity is not duplicated accidentally
+        - null override remains distinct from missing data
+    prospective_owner:
+      status: unresolved
+      render_identity_candidate: Trixel or dedicated asset authority, subject to proof
+      resource_resolution_candidate: asset resolver
+      reuse_policy_candidate: Ob-Scene package resource table
+      assembly_candidate: Ob-Scene compiler
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RENDER-002
+    domain: camera
+    observed_fact:
+      kind: perspective_camera
+      node_path: /Main/View/Camera
+      parent_path: /Main/View
+      parent_transform:
+        position: [0.0, 0.45, 0.0]
+        rotation_degrees: [-25.0, 30.0, 0.0]
+        scale: [1.0, 1.0, 0.999999]
+      local_position: [0.0, 0.0, 6.0]
+      derived_global_position: [2.718922, 2.985708, 4.709311]
+      projection: perspective
+      fov_degrees: 40.0
+      near: 0.05000000074506
+      far: 4000.0
+      cull_mask: 1048575
+      environment_binding: res://scenes/main-environment.tres
+      current_when_unmounted_by_probe: false
+    required_contract_expression:
+      requirements:
+        - camera identity
+        - parent or rig identity
+        - projection mode
+        - field of view
+        - near and far clipping
+        - local transform
+        - culling policy
+        - optional environment binding
+        - explicit activation intent
+      validation:
+        - near is positive and less than far
+        - activation intent must not be inferred from unmounted probe state
+    prospective_owner:
+      status: unresolved
+      declaration_candidate: Obsidian vault scene declaration
+      placement_candidate: Topologist
+      metrics_candidate: Cartographer
+      assembly_candidate: Ob-Scene compiler
+      runtime_activation_consumer: Godot adapter
+
+  - id: CAP-RENDER-003
+    domain: lighting
+    observed_fact:
+      kind: directional_light
+      node_path: /Main/Sun
+      rotation_degrees: [-50.0, 140.0, 0.0]
+      color: [1.0, 1.0, 1.0, 1.0]
+      energy: 1.0
+      indirect_energy: 1.0
+      shadows_enabled: true
+      shadow_opacity_serialized: 0.95
+      cull_mask: 4294967295
+    required_contract_expression:
+      requirements:
+        - light identity and type
+        - transform or direction
+        - color and energy
+        - explicit shadow policy
+        - culling or affected-layer policy
+      validation:
+        - supported light type
+        - finite normalized or declared-range color values
+        - nonnegative energy
+    prospective_owner:
+      status: unresolved
+      declaration_candidate: Obsidian vault scene declaration
+      scene_metrics_candidate: Cartographer
+      assembly_candidate: Ob-Scene compiler
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RENDER-004
+    domain: environment
+    observed_fact:
+      kind: external_environment_resource
+      world_environment_node: /Main/WorldEnvironment
+      resource: res://scenes/main-environment.tres
+      camera_binding: /Main/View/Camera
+      selected_observed_values:
+        background_mode: 1
+        background_color: [0.6624, 0.6923, 0.7574, 1.0]
+        ambient_light_source: 2
+        ambient_light_color: [0.4951, 0.4816, 0.5649, 1.0]
+        ambient_light_energy: 1.15
+        tonemap_mode: 2
+        adjustment_enabled: true
+      nested_sky_resource: res://scenes/main-environment.tres::Sky_7bk1c
+    required_contract_expression:
+      requirements:
+        - environment identity
+        - external or packaged resource binding
+        - binding targets
+        - nested resource dependency closure
+        - policy distinguishing opaque native resource from declarative environment fields
+      validation:
+        - environment resource resolves
+        - nested dependencies resolve
+        - scene and camera bindings reference the intended shared identity
+      unresolved_question: >-
+        Whether v0.1 packages the .tres as an opaque native asset or expresses
+        environment fields directly is not yet decided.
+    prospective_owner:
+      status: unresolved
+      environment_declaration_candidate: Obsidian vault world-side declaration
+      resource_resolution_candidate: asset resolver
+      package_policy_candidate: Ob-Scene compiler contract
+      validation_candidate: package resource validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-PHYSICS-001
+    domain: physical_world
+    observed_fact:
+      kind: generated_box_primitive
+      node_path: /Main/Floor
+      godot_representation: CSGBox3D
+      size: [100.0, 0.001, 100.0]
+      local_transform:
+        position: [0.0, 0.0, 0.0]
+        rotation_degrees: [0.0, 0.0, 0.0]
+        scale: [1.0, 1.0, 1.0]
+      static_geometry_intent_observed: floor
+      collision_enabled: false
+      collision_layer: 1
+      collision_mask: 1
+      material: null
+    required_contract_expression:
+      requirements:
+        - engine-neutral primitive kind
+        - dimensions and units
+        - local transform
+        - semantic or assembly role
+        - explicit collision grant or denial
+        - layer and mask fields when collision is enabled or preserved for mapping
+        - optional material binding with explicit null
+      validation:
+        - positive finite dimensions
+        - collision intent must be explicit
+        - adapter must not infer collision merely because geometry exists
+      godot_adapter_mapping: CSGBox3D is an observed realization, not canonical vocabulary
+    prospective_owner:
+      status: unresolved
+      declaration_candidate: unresolved between vault scene, WorldField, Trixel, or primitive geometry contract
+      placement_candidate: Topologist
+      measurement_candidate: Cartographer
+      assembly_candidate: Ob-Scene compiler
+      validation_candidate: independent geometry and collision validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RUNTIME-001
+    domain: runtime_behavior
+    observed_fact:
+      kind: attached_scripts
+      count: 0
+      value: []
+    required_contract_expression:
+      requirements:
+        - closed-world attached-script requirement set
+        - explicit empty list when no scripts are required
+      validation:
+        - omitted field is not equivalent to confirmed empty
+        - undeclared script attachment is rejected
+    prospective_owner:
+      status: unresolved
+      declaration_candidate: Obsidian vault scene declaration
+      behavior_authority_candidate: EngAIn authority layer
+      package_validation_candidate: independent package validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RUNTIME-002
+    domain: runtime_behavior
+    observed_fact:
+      kind: project_autoloads
+      count: 0
+      value: []
+    required_contract_expression:
+      requirements:
+        - closed-world required-runtime-services or autoload set
+        - explicit empty list when no global services are required
+      validation:
+        - omitted field is not equivalent to confirmed empty
+        - runtime must not inject undeclared global authority or services
+    prospective_owner:
+      status: unresolved
+      requirement_declaration_candidate: Obsidian vault scene declaration
+      service_routing_candidate: EngAInOS
+      package_validation_candidate: independent package validator
+      runtime_consumer: Godot adapter
+
+  - id: CAP-RESOURCE-001
+    domain: resource_dependencies
+    observed_fact:
+      kind: direct_scene_dependencies
+      count: 6
+      resources:
+        - res://sample/Mini Arena/Models/GLB format/banner.glb
+        - res://sample/Mini Arena/Models/GLB format/column.glb
+        - res://sample/Mini Arena/Models/GLB format/tree.glb
+        - res://sample/Mini Arena/Models/GLB format/bricks.glb
+        - res://sample/Mini Arena/Models/GLB format/statue.glb
+        - res://scenes/main-environment.tres
+      transitive_resource_observed:
+        - res://sample/Mini Arena/Models/GLB format/colormap.tres
+    required_contract_expression:
+      requirements:
+        - deterministic resource table
+        - direct versus transitive dependency classification
+        - stable package-relative identity
+        - resource type or capability declaration
+        - digest or equivalent integrity binding in a later package contract
+      validation:
+        - dependency closure is complete
+        - every resource resolves before scene admission
+        - duplicate references reuse one identity
+        - no undeclared path fallback
+    prospective_owner:
+      status: unresolved
+      source_identity_candidate: asset authority
+      resolution_candidate: asset resolver
+      integrity_candidate: ZON or independent package validator
+      package_assembly_candidate: Ob-Scene compiler
+      runtime_consumer: Godot adapter
+
+ownership_summary:
+  settled:
+    vault_declaration:
+      owns: authoritative authored scene declarations
+      must_not_own: runtime-invented state
+    ob_scene_workspace:
+      owns: current contracts, manifests, decisions, evidence, gates, and isolated prototypes
+      must_not_own: existing EngAIn or Trixel repository history
+    godot_adapter:
+      owns: target-specific instantiation and rendering
+      must_not_own: canon, asset identity, placement authority, or package approval
+  prospective:
+    MrLore_or_asset_authority:
+      candidate_for: semantic asset identity
+    Topologist:
+      candidate_for: placement and spatial relationships
+    Cartographer:
+      candidate_for: dimensions, units, and scene metrics
+    EngAInOS:
+      candidate_for: governed routing
+    ZON:
+      candidate_for: integrity or validation participation
+    Trixel:
+      candidate_for: geometry, topology, provenance, or render identity only where proven
+  unresolved:
+    - canonical engine-neutral primitive declaration owner
+    - external environment packaging policy
+    - shared material identity and deduplication owner
+    - exact asset-resolver boundary
+    - exact division between vault-authored and compiler-derived fields
+    - stable Compatible Companion capsule ABI
+
+phase_gate:
+  archaeology: complete
+  contract_discovery: active
+  next_required_artifact: >-
+    donor-equivalence source contract mapping each observed capability from
+    declarations admitted through existing EngAIn top-level book* ingress to
+    authority-resolved fields, workspace-derived fields, and emitted .osp fields
+  then_required_artifact: minimal empirical .osp capability contract
+  source_boundary:
+    workspace: non_vault_control_plane
+    vault_discovery: existing_engain_dot_obsidian_discovery
+    canonical_story_ingress: immediate_vault_root_book_prefix_folders
+    authored_file_extensions: [.md, .txt]
+    observed_post_book_shape: book/chapter/scene/scene_file
+    existing_chapter_discovery_supports_observed_shape: false
+    post_book_traversal_contract: unresolved
+    authored_vs_generated_file_classification: unresolved
+  blocked_until_later:
+    - generalized Markdown schema
+    - broad Godot adapter
+    - component wiring
+    - repository assembly
+    - umbrella GitHub creation

@@ -1,0 +1,63 @@
+Godot Engine v4.6.1.stable.official.14d19694e - https://godotengine.org
+
+===== ASSEMBLED SCENE FORENSICS =====
+scene=res://scenes/main.tscn
+
+===== DIRECT RESOURCE DEPENDENCIES =====
+uid://basbm4qaiq6k5::::res://sample/Mini Arena/Models/GLB format/column.glb
+uid://cm77bbr0io118::::res://scenes/main-environment.tres
+uid://bqxa36hkpl1hj::::res://sample/Mini Arena/Models/GLB format/banner.glb
+uid://gaivtq4jlu8u::::res://sample/Mini Arena/Models/GLB format/tree.glb
+uid://dp4f8paatagro::::res://sample/Mini Arena/Models/GLB format/bricks.glb
+uid://nl2p4gn2t5ke::::res://sample/Mini Arena/Models/GLB format/statue.glb
+
+===== PROJECT AUTOLOADS =====
+(none)
+
+===== SCENE TREE =====
+/Main | type=Node3D | scene_file=res://scenes/main.tscn | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(0.0, 0.0, 0.0) | visible=true
+/Main/WorldEnvironment | type=WorldEnvironment | environment=res://scenes/main-environment.tres (Environment) | camera_attributes=null | compositor=null | env.background_mode=1 | env.background_color=(0.6624, 0.6923, 0.7574, 1.0) | env.background_energy_multiplier=1.0 | env.sky=res://scenes/main-environment.tres::Sky_7bk1c (Sky) | env.ambient_light_source=2 | env.ambient_light_color=(0.4951, 0.4816, 0.5649, 1.0) | env.ambient_light_energy=1.14999997615814 | env.reflected_light_source=0 | env.tonemap_mode=2 | env.tonemap_exposure=1.0 | env.tonemap_white=1.0 | env.glow_enabled=false | env.fog_enabled=false | env.fog_light_color=(0.518, 0.553, 0.608, 1.0) | env.fog_density=0.00999999977648 | env.volumetric_fog_enabled=false | env.volumetric_fog_density=0.05000000074506 | env.adjustment_enabled=true
+  RESOURCE_BINDING node=/Main/WorldEnvironment property=environment value=res://scenes/main-environment.tres (Environment)
+/Main/Floor | type=CSGBox3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(0.0, 0.0, 0.0) | visible=true | use_collision=false | collision_layer=1 | collision_mask=1 | size=(100.0, 0.001, 100.0) | material=null
+/Main/View | type=Node3D | position=(0.0, 0.45, 0.0) | rotation_degrees=(-25.0, 30.0, 0.0) | scale=(1.0, 1.0, 0.999999) | global_position=(0.0, 0.45, 0.0) | visible=true
+/Main/View/Camera | type=Camera3D | position=(0.0, 0.0, 6.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(2.718922, 2.985708, 4.709311) | visible=true | current=false | projection=perspective | fov=40.0 | size=1.0 | near=0.05000000074506 | far=4000.0 | keep_aspect=1 | cull_mask=1048575
+  RESOURCE_BINDING node=/Main/View/Camera property=environment value=res://scenes/main-environment.tres (Environment)
+/Main/Sun | type=DirectionalLight3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(-50.0, 140.0, 0.0) | scale=(1.000001, 1.0, 1.0) | global_position=(0.0, 0.0, 0.0) | visible=true | color=(1.0, 1.0, 1.0, 1.0) | energy=1.0 | indirect_energy=1.0 | shadow_enabled=true | cull_mask=4294967295 | angular_distance=100.0 | sky_mode=0
+/Main/Sample | type=Node3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(0.0, 0.0, 0.0) | visible=true
+/Main/Sample/Banner | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/banner.glb | position=(0.735318, 0.0, 0.295037) | rotation_degrees=(0.0, 19.99998, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(0.735318, 0.0, 0.295037) | visible=true
+/Main/Sample/Banner/banner | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(0.735318, 0.0, 0.295037) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/banner.glb::ArrayMesh_q1oe2 (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Banner/banner property=mesh value=res://sample/Mini Arena/Models/GLB format/banner.glb::ArrayMesh_q1oe2 (ArrayMesh)
+/Main/Sample/Column | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/column.glb | position=(-0.264682, 0.0, 0.295037) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-0.264682, 0.0, 0.295037) | visible=true
+/Main/Sample/Column/column | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-0.264682, 0.0, 0.295037) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/column.glb::ArrayMesh_mmf1m (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Column/column property=mesh value=res://sample/Mini Arena/Models/GLB format/column.glb::ArrayMesh_mmf1m (ArrayMesh)
+/Main/Sample/Tree | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/tree.glb | position=(-1.51468, 0.0, 0.295037) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-1.51468, 0.0, 0.295037) | visible=true
+/Main/Sample/Tree/tree | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-1.51468, 0.0, 0.295037) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/tree.glb::ArrayMesh_exrfi (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Tree/tree property=mesh value=res://sample/Mini Arena/Models/GLB format/tree.glb::ArrayMesh_exrfi (ArrayMesh)
+/Main/Sample/Tree (small) | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/tree.glb | position=(-1.76468, 0.0, 0.795037) | rotation_degrees=(0.0, 45.0, 0.0) | scale=(0.799999, 0.8, 0.799999) | global_position=(-1.76468, 0.0, 0.795037) | visible=true
+/Main/Sample/Tree (small)/tree | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-1.76468, 0.0, 0.795037) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/tree.glb::ArrayMesh_exrfi (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Tree (small)/tree property=mesh value=res://sample/Mini Arena/Models/GLB format/tree.glb::ArrayMesh_exrfi (ArrayMesh)
+/Main/Sample/Bricks | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/bricks.glb | position=(-0.264682, 0.0, 1.54504) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-0.264682, 0.0, 1.54504) | visible=true
+/Main/Sample/Bricks/bricks | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(-0.264682, 0.0, 1.54504) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/bricks.glb::ArrayMesh_74oin (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Bricks/bricks property=mesh value=res://sample/Mini Arena/Models/GLB format/bricks.glb::ArrayMesh_74oin (ArrayMesh)
+/Main/Sample/Statue | type=Node3D | scene_file=res://sample/Mini Arena/Models/GLB format/statue.glb | position=(1.73532, 0.0, 0.295037) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(1.73532, 0.0, 0.295037) | visible=true
+/Main/Sample/Statue/statue | type=MeshInstance3D | position=(0.0, 0.0, 0.0) | rotation_degrees=(0.0, 0.0, 0.0) | scale=(1.0, 1.0, 1.0) | global_position=(1.73532, 0.0, 0.295037) | visible=true | mesh=res://sample/Mini Arena/Models/GLB format/statue.glb::ArrayMesh_3apah (ArrayMesh) | material_override=null | cast_shadow=1 | surface_count=1 | surface_0_material=res://sample/Mini Arena/Models/GLB format/colormap.tres (StandardMaterial3D)
+  RESOURCE_BINDING node=/Main/Sample/Statue/statue property=mesh value=res://sample/Mini Arena/Models/GLB format/statue.glb::ArrayMesh_3apah (ArrayMesh)
+
+===== ASSEMBLY SUMMARY =====
+-- Instanced scene assets --
+res://sample/Mini Arena/Models/GLB format/banner.glb | count=1
+res://sample/Mini Arena/Models/GLB format/bricks.glb | count=1
+res://sample/Mini Arena/Models/GLB format/column.glb | count=1
+res://sample/Mini Arena/Models/GLB format/statue.glb | count=1
+res://sample/Mini Arena/Models/GLB format/tree.glb | count=2
+-- Node types --
+CSGBox3D | count=1
+Camera3D | count=1
+DirectionalLight3D | count=1
+MeshInstance3D | count=6
+Node3D | count=9
+WorldEnvironment | count=1
+-- Attached scripts --
+(none)
+
+===== INSPECTION COMPLETE =====

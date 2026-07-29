@@ -1,0 +1,77 @@
+{
+  "$id": "mettaext.t3_per_witness_input.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "contract": {"const": "mettaext.t3_per_witness_input.v0.1"},
+    "input_id": {"pattern": "^input\\.t3\\.[0-9a-f]{64}$", "type": "string"},
+    "witness": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {"const": "surface_candidate"},
+        "source_span": {
+          "additionalProperties": false,
+          "properties": {
+            "byte_end": {"minimum": 1, "type": "integer"},
+            "byte_start": {"minimum": 0, "type": "integer"},
+            "char_end": {"minimum": 1, "type": "integer"},
+            "char_start": {"minimum": 0, "type": "integer"},
+            "column_end": {"minimum": 2, "type": "integer"},
+            "column_start": {"minimum": 1, "type": "integer"},
+            "line": {"minimum": 1, "type": "integer"}
+          },
+          "required": ["byte_start", "byte_end", "char_start", "char_end", "line", "column_start", "column_end"],
+          "type": "object"
+        },
+        "surface": {"minLength": 1, "type": "string"},
+        "witness_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "witness_id": {"pattern": "^witness\\.surface_candidate\\.[0-9a-f]{24}$", "type": "string"}
+      },
+      "required": ["witness_id", "witness_hash", "kind", "surface", "source_span"],
+      "type": "object"
+    },
+    "context": {
+      "additionalProperties": false,
+      "properties": {
+        "anchor_relative_span": {
+          "additionalProperties": false,
+          "properties": {
+            "byte_end": {"minimum": 1, "type": "integer"},
+            "byte_start": {"minimum": 0, "type": "integer"},
+            "char_end": {"minimum": 1, "type": "integer"},
+            "char_start": {"minimum": 0, "type": "integer"}
+          },
+          "required": ["byte_start", "byte_end", "char_start", "char_end"],
+          "type": "object"
+        },
+        "context_artifact_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "context_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "context_receipt_file_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "context_receipt_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "context_window_id": {"pattern": "^context\\.window\\.[0-9a-f]{64}$", "type": "string"},
+        "encoding": {"const": "UTF-8"},
+        "selection_policy_id": {"minLength": 1, "maxLength": 128, "type": "string"},
+        "selection_policy_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "source_absolute_span": {
+          "additionalProperties": false,
+          "properties": {
+            "byte_end": {"minimum": 1, "type": "integer"},
+            "byte_start": {"minimum": 0, "type": "integer"},
+            "char_end": {"minimum": 1, "type": "integer"},
+            "char_start": {"minimum": 0, "type": "integer"}
+          },
+          "required": ["byte_start", "byte_end", "char_start", "char_end"],
+          "type": "object"
+        },
+        "source_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "span_convention": {"const": "zero_based_half_open"},
+        "text": {"minLength": 1, "type": "string"}
+      },
+      "required": ["context_window_id", "context_hash", "context_artifact_sha256", "context_receipt_hash", "context_receipt_file_sha256", "selection_policy_id", "selection_policy_sha256", "source_sha256", "encoding", "span_convention", "source_absolute_span", "anchor_relative_span", "text"],
+      "type": "object"
+    }
+  },
+  "required": ["contract", "input_id", "witness", "context"],
+  "title": "Mettaext T3 per-witness semantic input v0.1",
+  "type": "object"
+}

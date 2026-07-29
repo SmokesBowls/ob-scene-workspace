@@ -1,0 +1,69 @@
+{type:internal_monologue, speaker:unknown} "*Scene 01*"
+{type:dialogue, speaker:Kael} "If you keep staring at the wall, it might actually start talking back,"
+{type:blank}
+{type:narration} The room smelled of damp earth and old wool.
+{type:narration} It was a small cottage with a leaking roof and a floor made of packed dirt.
+{type:narration} Outside, the village of Oakhaven sat in a state of permanent stillness.
+{type:narration} There were no monuments here.
+{type:narration} There were no legends.
+{type:narration} The most exciting event of the last decade had been the collapse of the grain silo, and even that had happened slowly.
+{type:blank}
+{type:narration} Elian leaned his head against the lime-washed stone.
+{type:narration} He was twenty-two, and he had spent every single one of those years within a three-mile radius of the town square.
+{type:narration} He worked at the tannery, scrubbing hides in a vat of pungent lye.
+{type:narration} Every day was a mirror of the one before.
+{type:narration} He knew exactly which floorboards creaked and exactly how many steps it took to reach the river.
+{type:blank}
+{type:narration} Kael tossed a potato skin into the fire.
+{type:narration} He was the only person in the village who didn't seem bothered by the silence.
+{type:narration} He moved with a casual laziness that bordered on a coma.
+{type:narration} For years, they had shared this same small room, eating the same bland porridge and watching the same gray clouds drift toward the mountains.
+{type:narration} They were the only two people in Oakhaven who felt the itch, though neither of them had ever dared to name it.
+{type:blank}
+{type:dialogue, speaker:Elian} "I heard the merchant from the coast talking about the Glass Coast,"
+{type:blank}
+{type:narration} Kael stopped peeling.
+{type:narration} He looked at Elian with a sudden, sharp intensity.
+{type:narration} "The merchant is a liar.
+{type:narration} He's paid to sell us fancy salt and silk ribbons.
+{type:narration} There is no Glass Coast." He paused, his grip tightening on the knife.
+{type:narration} "But if there were...
+{type:narration} I bet the air would actually feel like it had something in it.
+{type:narration} Not just dust and sheep shit."
+{type:blank}
+{type:narration} A heavy thud echoed from the street outside.
+{type:narration} It was the sound of the village Elder’s staff hitting the cobblestones, signaling the evening census.
+{type:narration} In Oakhaven, the census wasn't for taxes; it was to ensure no one had wandered off into the woods.
+{type:narration} The Elder believed the world outside was a chaotic void that swallowed people whole.
+{type:narration} It was a philosophy that kept the village safe, and utterly suffocating.
+{type:blank}
+{type:narration} Elian looked at his hands.
+{type:narration} They were stained a permanent, sickly yellow from the tannery lye.
+{type:narration} He imagined those hands touching something that wasn't a hide or a potato—something like a map, or a sword, or the railing of a ship.
+{type:narration} He didn't want to be a hero; he just wanted to be someone who didn't know exactly what tomorrow looked like.
+{type:blank}
+{type:dialogue, speaker:Elian} "We could just go,"
+{type:blank}
+{type:narration} Kael laughed, a short, dry sound.
+{type:narration} He looked at the door, then back at Elian.
+{type:narration} The laziness was gone, replaced by a restless energy that made him seem suddenly larger in the small room.
+{type:narration} He didn't ask if Elian was joking.
+{type:narration} He didn't ask about the risks.
+{type:narration} He simply stood up, leaving the half-peeled potato to roll across the dirt floor.
+{type:blank}
+{type:narration} The sound of the Elder’s staff grew louder, a rhythmic *thump-clack* that felt like a countdown.
+{type:narration} It was the sound of a life spent in a circle.
+{type:narration} Elian felt a surge of genuine panic, a sudden, sharp realization that if he didn't move now, he would be scrubbing hides for the next fifty years until he eventually became part of the dirt floor himself.
+{type:blank}
+{type:narration} He didn't pack a bag.
+{type:narration} There was nothing in the cottage worth taking except for a few rusted tools and some moldy blankets.
+{type:narration} He grabbed his coat and stepped toward the back window, the one that looked toward the mountains and the suffocating, silent woods.
+{type:narration} As he climbed onto the sill, he heard the Elder's staff stop directly outside their front door.
+{type:blank}
+{type:dialogue, speaker:unknown} "Elian? Kael?"
+{type:narration} the Elder called, his voice like dry parchment rubbing together.
+{type:blank}
+{type:narration} Kael didn't wait for the door to open.
+{type:narration} He leaped through the window with a surprising, athletic grace, landing in the damp mud with a heavy thud.
+{type:narration} Elian followed, his heart hammering against his ribs.
+{type:narration} They didn't look back at the cottage or the small, gray square of their existence.

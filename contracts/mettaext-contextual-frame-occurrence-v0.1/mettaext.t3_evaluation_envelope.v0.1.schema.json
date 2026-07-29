@@ -1,0 +1,88 @@
+{
+  "$id": "mettaext.t3_evaluation_envelope.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {"properties": {"semantic_result": {"const": "proposed"}}, "required": ["semantic_result"]},
+      "then": {
+        "properties": {
+          "proposal_hashes": {"minProperties": 1},
+          "proposal_refs": {"minItems": 1}
+        },
+        "not": {"required": ["abstention_reason"]}
+      },
+      "else": {
+        "properties": {
+          "proposal_hashes": {"maxProperties": 0},
+          "proposal_refs": {"maxItems": 0}
+        },
+        "required": ["abstention_reason"]
+      }
+    }
+  ],
+  "properties": {
+    "abstention_reason": {"enum": ["insufficient_context", "no_contextual_frame_supported", "ambiguous_without_grounding", "unsupported_semantic_shape"]},
+    "anchor": {
+      "additionalProperties": false,
+      "properties": {
+        "witness_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "witness_id": {"pattern": "^witness\\.surface_candidate\\.[0-9a-f]{24}$", "type": "string"}
+      },
+      "required": ["witness_id", "witness_hash"],
+      "type": "object"
+    },
+    "capture": {
+      "additionalProperties": false,
+      "properties": {
+        "capture_id": {"pattern": "^capture\\.t3\\.[0-9a-f]{64}$", "type": "string"},
+        "response_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"}
+      },
+      "required": ["capture_id", "response_sha256"],
+      "type": "object"
+    },
+    "context": {
+      "additionalProperties": false,
+      "properties": {
+        "context_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "context_window_id": {"pattern": "^context\\.window\\.[0-9a-f]{64}$", "type": "string"}
+      },
+      "required": ["context_window_id", "context_hash"],
+      "type": "object"
+    },
+    "contract": {"const": "mettaext.t3_evaluation_envelope.v0.1"},
+    "evaluation_id": {"pattern": "^evaluation\\.t3\\.[0-9a-f]{64}$", "type": "string"},
+    "input_id": {"pattern": "^input\\.t3\\.[0-9a-f]{64}$", "type": "string"},
+    "proposal_hashes": {
+      "additionalProperties": false,
+      "patternProperties": {
+        "^proposal\\.frame_occurrence\\.[0-9a-f]{64}$": {"pattern": "^[0-9a-f]{64}$", "type": "string"}
+      },
+      "type": "object"
+    },
+    "proposal_refs": {
+      "items": {"pattern": "^proposal\\.frame_occurrence\\.[0-9a-f]{64}$", "type": "string"},
+      "type": "array",
+      "uniqueItems": true
+    },
+    "semantic_result": {"enum": ["proposed", "abstained"]},
+    "t2_audit_binding": {
+      "additionalProperties": false,
+      "properties": {
+        "attachment_stage": {"const": "deterministic_builder_after_capture"},
+        "audit_binding_hash": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "exact_surface": {"minLength": 1, "type": "string"},
+        "semantic_input": {"const": false},
+        "t2_contract": {"const": "mettaext.pass2_candidate_fragment.v0.1"},
+        "t2_fixture_sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"},
+        "t2_group_id": {"pattern": "^candidate\\.entity_reference\\.[0-9a-f]{64}$", "type": "string"},
+        "t2_surface_id": {"pattern": "^t2\\.surface\\.[0-9a-f]{64}$", "type": "string"}
+      },
+      "required": ["t2_contract", "t2_fixture_sha256", "t2_group_id", "t2_surface_id", "exact_surface", "attachment_stage", "semantic_input", "audit_binding_hash"],
+      "type": "object"
+    }
+  },
+  "required": ["contract", "evaluation_id", "input_id", "anchor", "context", "capture", "semantic_result", "proposal_refs", "proposal_hashes", "t2_audit_binding"],
+  "title": "Mettaext T3 per-witness evaluation envelope v0.1",
+  "type": "object"
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": "ob_scene.experimental.scene_facts.v0.1",
+  "source": {
+    "book_id": "book 01",
+    "chapter_id": "chapter 001",
+    "scene_id": "scene_01",
+    "source_path": "book 01/chapter 001/scene_01/scene_01.md",
+    "source_sha256": "b649ece73f9ad052102d82d3fc54591b6fc1ec8c40b1c1dec5d510c86af49529"
+  },
+  "identity": {
+    "authored_heading": "Scene 01",
+    "order": 1
+  },
+  "locations": [
+    {
+      "name": "small cottage",
+      "presence": "present",
+      "evidence_quotes": [
+        "It was a small cottage with a leaking roof and a floor made of packed dirt."
+      ]
+    },
+    {
+      "name": "village square",
+      "presence": "referenced",
+      "evidence_quotes": [
+        "...within a three-mile radius of the town square."
+      ]
+    },
+    {
+      "name": "river",
+      "presence": "referenced",
+      "evidence_quotes": [
+        "...exactly how many steps it took to reach the river."
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kael",
+      "entity_type": "character",
+      "presence": "present",
+      "roles": [],
+      "evidence_quotes": [
+        "\"If you keep staring at the wall, it might actually start talking back,\" Kael said."
+      ]
+    },
+    {
+      "name": "Elian",
+      "entity_type": "character",
+      "presence": "present",
+      "roles": [],
+      "evidence_quotes": [
+        "\"I heard the merchant from the coast talking about the Glass Coast,\" Elian said, his voice sounding loud in the small room."
+      ]
+    },
+    {
+      "name": "Elder",
+      "entity_type": "character",
+      "presence": "referenced",
+      "roles": [],
+      "evidence_quotes": [
+        "\"Elian? Kael?\" the Elder called, his voice like dry parchment rubbing together."
+      ]
+    },
+    {
+      "name": "merchant",
+      "entity_type": "character",
+      "presence": "referenced",
+      "roles": [],
+      "evidence_quotes": [
+        "\"I heard the merchant from the coast talking about the Glass Coast,\" Elian said, his voice sounding loud in the small room."
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "name": "potato",
+      "presence": "present",
+      "interactable_in_prose": true,
+      "evidence_quotes": [
+        "...from the potato he was peeling."
+      ]
+    },
+    {
+      "name": "knife",
+      "presence": "present",
+      "interactable_in_prose": false,
+      "evidence_quotes": [
+        "\"The merchant is a liar. He's paid to sell us fancy salt and silk ribbons. There is no Glass Coast.\" He paused, his grip tightening on the knife."
+      ]
+    },
+    {
+      "name": "coat",
+      "presence": "present",
+      "interactable_in_prose": true,
+      "evidence_quotes": [
+        "He grabbed his coat and stepped toward the back window"
+      ]
+    }
+  ],
+  "entrances_exits": [
+    {
+      "name": "front door",
+      "kind": "entrance",
+      "used": false,
+      "used_by": [],
+      "evidence_quote": "\"Elian? Kael?\" the Elder called"
+    },
+    {
+      "name": "back window",
+      "kind": "exit",
+      "used": true,
+      "used_by": [
+        "Kael",
+        "Elian"
+      ],
+      "evidence_quote": "He grabbed his coat and stepped toward the back window"
+    }
+  ],
+  "actions": [
+    {
+      "sequence": 1,
+      "actor": "Kael",
+      "action": "peeling a potato",
+      "target": null,
+      "result": null,
+      "evidence_quote": "...from the potato he was peeling."
+    },
+    {
+      "sequence": 2,
+      "actor": "Elian",
+      "action": "leaning his head against a wall",
+      "target": "lime-washed stone",
+      "result": null,
+      "evidence_quote": "Elian leaned his head against the lime-washed stone."
+    },
+    {
+      "sequence": 3,
+      "actor": "Kael",
+      "action": "tossing a potato skin into fire",
+      "target": null,
+      "result": null,
+      "evidence_quote": "Kael tossed a potato skin into the fire."
+    },
+    {
+      "sequence": 4,
+      "actor": "Elian",
+      "action": "speaking about merchant",
+      "target": null,
+      "result": null,
+      "evidence_quote": "\"I heard the merchant from the coast talking about the Glass Coast,\" Elian said"
+    },
+    {
+      "sequence": 5,
+      "actor": "Kael",
+      "action": "speaking against merchant and imagining air quality",
+      "target": null,
+      "result": null,
+      "evidence_quote": "\"The merchant is a liar. He's paid to sell us fancy salt and silk ribbons. There is no Glass Coast.\" ... \"But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit."
+    },
+    {
+      "sequence": 6,
+      "actor": "Elian",
+      "action": "whispering suggestion to leave",
+      "target": null,
+      "result": null,
+      "evidence_quote": "\"We could just go,\" Elian whispered."
+    },
+    {
+      "sequence": 7,
+      "actor": "Kael",
+      "action": "standing up and leaving potato behind",
+      "target": null,
+      "result": null,
+      "evidence_quote": "...simply stood up, leaving the half-peeled potato to roll across the dirt floor."
+    },
+    {
+      "sequence": 8,
+      "actor": "Elian",
+      "action": "grabbing coat and stepping toward window",
+      "target": null,
+      "result": null,
+      "evidence_quote": "He grabbed his coat and stepped toward the back window"
+    },
+    {
+      "sequence": 9,
+      "actor": "Elian",
+      "action": "climbing onto sill",
+      "target": null,
+      "result": null,
+      "evidence_quote": "As he climbed onto the sill,"
+    },
+    {
+      "sequence": 10,
+      "actor": "Kael",
+      "action": "leaping through window and landing in mud",
+      "target": null,
+      "result": null,
+      "evidence_quote": "He leaped through the window with a surprising, athletic grace, landing in the damp mud with a heavy thud."
+    },
+    {
+      "sequence": 11,
+      "actor": "Elian",
+      "action": "following Kael out of window",
+      "target": null,
+      "result": null,
+      "evidence_quote": "Elian followed, his heart hammering against his ribs."
+    }
+  ],
+  "dialogue": [
+    {
+      "sequence": 1,
+      "speaker": "Kael",
+      "listener": "implied Elian",
+      "text": "\"If you keep staring at the wall, it might actually start talking back\""
+    },
+    {
+      "sequence": 2,
+      "speaker": "Elian",
+      "listener": "Kael",
+      "text": "\"I heard the merchant from the coast talking about the Glass Coast,\""
+    },
+    {
+      "sequence": 3,
+      "speaker": "Elian",
+      "listener": "implied Kael",
+      "text": "\"He said the sand there is actually crushed diamonds. That the water is so clear you can see the bottom of the ocean from a boat."
+    },
+    {
+      "sequence": 4,
+      "speaker": "Kael",
+      "listener": "Elian",
+      "text": "\"The merchant is a liar. He's paid to sell us fancy salt and silk ribbons. There is no Glass Coast.\" \"But if there were... I bet the air would actually feel like it had something in it. Not just dust and sheep shit."
+    },
+    {
+      "sequence": 5,
+      "speaker": "Elian",
+      "listener": "Kael",
+      "text": "\"We could just go,\""
+    }
+  ],
+  "state": {
+    "starting_conditions": [
+      "The room smelled of damp earth and old wool."
+    ],
+    "ending_conditions": [
+      "They didn't look back at the cottage or the small, gray square of their existence."
+    ],
+    "changes": [
+      {
+        "subject": "Kael",
+        "attribute": "energy level",
+        "from": "casual laziness that bordered on a coma",
+        "to": "restless energy that made him seem suddenly larger in the small room.",
+        "evidence_quote": "...replaced by a restless energy that made him seem suddenly larger in the small room."
+      },
+      {
+        "subject": "Elian and Kael",
+        "attribute": "location",
+        "from": "inside cottage",
+        "to": "outside in damp mud",
+        "evidence_quote": "...landing in the damp mud with a heavy thud."
+      }
+    ]
+  },
+  "explicit_asset_references": [],
+  "uncertainties": [
+    {
+      "claim": "The village Elder is present inside or immediately outside the cottage.",
+      "basis": "\"Elian? Kael?\" the Elder called, his voice like dry parchment rubbing together."
+    }
+  ]
+}

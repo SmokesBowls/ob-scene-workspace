@@ -1,0 +1,61 @@
+{
+  "source_pass1": "/mnt/data-drive/ob-scene-workspace/experiments/mettaext-scene-01-native-0001/out_pass1_scene_01.txt",
+  "signal_count": 5,
+  "signals": [
+    {
+      "signal_id": "spatial_0001",
+      "line": 12,
+      "signal_type": "spatial_signal",
+      "relation": "within",
+      "source_text": "He was twenty-two, and he had spent every single one of those years within a three-mile radius of the town square.",
+      "subject_hint": "years",
+      "object_hint": "threemile radius",
+      "confidence": 0.8,
+      "topology_link_hint": "QSLINK"
+    },
+    {
+      "signal_id": "spatial_0002",
+      "line": 14,
+      "signal_type": "spatial_signal",
+      "relation": "in_front_of",
+      "source_text": "Every day was a mirror of the one before.",
+      "subject_hint": "mirror",
+      "object_hint": null,
+      "confidence": 0.7,
+      "topology_link_hint": "OLINK"
+    },
+    {
+      "signal_id": "spatial_0003",
+      "line": 19,
+      "signal_type": "movement_signal",
+      "relation": "movement",
+      "source_text": "He moved with a casual laziness that bordered on a coma.",
+      "subject_hint": null,
+      "object_hint": "casual laziness",
+      "confidence": 0.8,
+      "topology_link_hint": "MOVELINK"
+    },
+    {
+      "signal_id": "spatial_0004",
+      "line": 52,
+      "signal_type": "movement_signal",
+      "relation": "stand",
+      "source_text": "He simply stood up, leaving the half-peeled potato to roll across the dirt floor.",
+      "subject_hint": "simply",
+      "object_hint": "up leaving",
+      "confidence": 0.75,
+      "topology_link_hint": "MOVELINK"
+    },
+    {
+      "signal_id": "spatial_0005",
+      "line": 67,
+      "signal_type": "spatial_signal",
+      "relation": "through",
+      "source_text": "He leaped through the window with a surprising, athletic grace, landing in the damp mud with a heavy thud.",
+      "subject_hint": "leaped",
+      "object_hint": "window",
+      "confidence": 0.75,
+      "topology_link_hint": "QSLINK"
+    }
+  ]
+}

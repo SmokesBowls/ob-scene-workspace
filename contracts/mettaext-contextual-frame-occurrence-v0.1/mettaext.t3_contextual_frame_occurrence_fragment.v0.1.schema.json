@@ -1,0 +1,388 @@
+{
+  "$id": "mettaext.t3_contextual_frame_occurrence_fragment.v0.1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "authority": {
+      "const": "semantic_proposal_collection"
+    },
+    "capture_count": {
+      "const": 80
+    },
+    "capture_ids": {
+      "items": {
+        "pattern": "^capture\\.t3\\.[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "captures": {
+      "items": {
+        "type": "object"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array"
+    },
+    "contract": {
+      "const": "mettaext.t3_contextual_frame_occurrence_fragment.v0.1"
+    },
+    "evaluation_count": {
+      "const": 80
+    },
+    "evaluation_ids": {
+      "items": {
+        "pattern": "^evaluation\\.t3\\.[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "evaluations": {
+      "items": {
+        "type": "object"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array"
+    },
+    "input_captures": {
+      "additionalProperties": false,
+      "maxProperties": 80,
+      "minProperties": 80,
+      "patternProperties": {
+        "^input\\.t3\\.[0-9a-f]{64}$": {
+          "pattern": "^capture\\.t3\\.[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "input_count": {
+      "const": 80
+    },
+    "input_ids": {
+      "items": {
+        "pattern": "^input\\.t3\\.[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "inputs": {
+      "items": {
+        "type": "object"
+      },
+      "maxItems": 80,
+      "minItems": 80,
+      "type": "array"
+    },
+    "ordering": {
+      "additionalProperties": false,
+      "properties": {
+        "evaluations": {
+          "const": "ascending_t1_byte_start_then_witness_id"
+        },
+        "proposals": {
+          "const": "evaluation_order_then_producer_item_index_then_proposal_id"
+        }
+      },
+      "required": [
+        "evaluations",
+        "proposals"
+      ],
+      "type": "object"
+    },
+    "promotion_state": {
+      "const": "proposal_only"
+    },
+    "proposal_count": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "proposal_hashes": {
+      "additionalProperties": false,
+      "patternProperties": {
+        "^proposal\\.frame_occurrence\\.[0-9a-f]{64}$": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "proposal_ids": {
+      "items": {
+        "pattern": "^proposal\\.frame_occurrence\\.[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "proposal_ownership": {
+      "additionalProperties": false,
+      "patternProperties": {
+        "^proposal\\.frame_occurrence\\.[0-9a-f]{64}$": {
+          "pattern": "^evaluation\\.t3\\.[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "proposals": {
+      "items": {
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "upstream": {
+      "additionalProperties": false,
+      "properties": {
+        "architecture_checkpoint_sha256": {
+          "const": "bde0cd03c67ec7440fa99986dba186f9b53841f8e25c3de62c462708a1642bb5"
+        },
+        "context_artifact_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "t1_fixture_sha256": {
+          "const": "a75d8ff68a8491566412355668e29e84d2bc5a5f146d6a8104e9e9dcfe6a6aee"
+        },
+        "t2_fixture_sha256": {
+          "const": "54a6857df31418a21d078e0e40e7b073a77f0d1e9ea5d3e7d592fde38953bea3"
+        }
+      },
+      "required": [
+        "architecture_checkpoint_sha256",
+        "t1_fixture_sha256",
+        "t2_fixture_sha256",
+        "context_artifact_sha256"
+      ],
+      "type": "object"
+    },
+    "witness_evaluations": {
+      "additionalProperties": false,
+      "maxProperties": 80,
+      "minProperties": 80,
+      "patternProperties": {
+        "^witness\\.surface_candidate\\.[0-9a-f]{24}$": {
+          "pattern": "^evaluation\\.t3\\.[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "propertyNames": {
+        "enum": [
+          "witness.surface_candidate.2b0b1e7f9e3cdd388aa4a5bf",
+          "witness.surface_candidate.3fe5ce99a89a9c08489551c4",
+          "witness.surface_candidate.55f26173f092eaad36b301fd",
+          "witness.surface_candidate.0b53ccb1b55dfbc85c1a8bdf",
+          "witness.surface_candidate.d06c9ce864a62897ae857aa5",
+          "witness.surface_candidate.63e8eb000228bf7818d05ed7",
+          "witness.surface_candidate.69b8640144b2a9a5feaecfb2",
+          "witness.surface_candidate.9424d211127d37e24df03021",
+          "witness.surface_candidate.233d1e8f70382ac545501579",
+          "witness.surface_candidate.5f55f3e07f6dcb51b881430d",
+          "witness.surface_candidate.797c4942b39ee882d177ced9",
+          "witness.surface_candidate.8cf5f760069748a5e4df1c5f",
+          "witness.surface_candidate.4dd1e60f505c2c5186d56152",
+          "witness.surface_candidate.ed8f39a9c52b08bc318dfbf6",
+          "witness.surface_candidate.fbd40e3ce451e2e1fb7b5da8",
+          "witness.surface_candidate.7259a6ac4a2f108a4801058d",
+          "witness.surface_candidate.db83c88ff8cdbe0a0fd5a51e",
+          "witness.surface_candidate.a13ac86f990f6ecbdf81066a",
+          "witness.surface_candidate.74ab91040985070e8d31a062",
+          "witness.surface_candidate.0758e4898c8d635fef717dab",
+          "witness.surface_candidate.f9d6c3e57acf9ec97e690a28",
+          "witness.surface_candidate.873de7b1dfc2585c48779728",
+          "witness.surface_candidate.0271d737f689c98e1015f990",
+          "witness.surface_candidate.5360fb03fd27f022c1fd9514",
+          "witness.surface_candidate.f4c345cc3f77726bd5e1b006",
+          "witness.surface_candidate.9f9bde077c37a74b08061cfc",
+          "witness.surface_candidate.ab5af0eeddf80033ce804909",
+          "witness.surface_candidate.a83284a46bb9279a9c0ee886",
+          "witness.surface_candidate.bdc2db05c23f69098a5674b8",
+          "witness.surface_candidate.c52642d1e024510cb3545faa",
+          "witness.surface_candidate.b4b2ad37cd4fa10f0a53b11c",
+          "witness.surface_candidate.9570c2e20ecd935fdcd20915",
+          "witness.surface_candidate.ab961414785afbcf49c23b59",
+          "witness.surface_candidate.6a1d3920b805518d9d4421b9",
+          "witness.surface_candidate.8eb47fc767b260764088d93d",
+          "witness.surface_candidate.1d25cadf28ddc01bb1fbab59",
+          "witness.surface_candidate.4253b5a3d88dcf89b27a92e2",
+          "witness.surface_candidate.8ff702fa00db9e059284e628",
+          "witness.surface_candidate.1e8bd3d6945f012f00e42377",
+          "witness.surface_candidate.793e97c9593d4b766f3cb18b",
+          "witness.surface_candidate.ddf3201ec1946a7f9be7f422",
+          "witness.surface_candidate.f533d8d95febbb0b985e2b54",
+          "witness.surface_candidate.918d3893e44f915074104f51",
+          "witness.surface_candidate.af910cc598eaa7806183484d",
+          "witness.surface_candidate.eae9ef439d3cbb7848ac2f75",
+          "witness.surface_candidate.f6dcfb1809c8d601ae70bb0d",
+          "witness.surface_candidate.dd56d8d8b734c4b5dcc3bf7c",
+          "witness.surface_candidate.d1555f9c96d4dfae48fb4921",
+          "witness.surface_candidate.7cc9ed5def214fd110d12d65",
+          "witness.surface_candidate.84624240babce7559db3ea22",
+          "witness.surface_candidate.a6a7b53b627002eafb2df643",
+          "witness.surface_candidate.5834a2169cc6c49a23de3f73",
+          "witness.surface_candidate.d91b3a1881f9eb0f2407461a",
+          "witness.surface_candidate.83127e6d6b1df1d8b6b843ee",
+          "witness.surface_candidate.71cda328872ff32ff34a0084",
+          "witness.surface_candidate.50945d3c515f2553d18641f4",
+          "witness.surface_candidate.712decdbc4b518078295c2c3",
+          "witness.surface_candidate.1a83f372bd2880f4e1facd38",
+          "witness.surface_candidate.a0c050a4744b761f96f13c19",
+          "witness.surface_candidate.32d3f408f6c52d97dff49b62",
+          "witness.surface_candidate.818edf4a23f6ccd7fc981bc2",
+          "witness.surface_candidate.c303b50c88fd8429742afeb6",
+          "witness.surface_candidate.f65360be4f9ddea84005d0b3",
+          "witness.surface_candidate.f328693f5b3d77f42ea27e9b",
+          "witness.surface_candidate.5b6f7fb4c9278cae15fa25cb",
+          "witness.surface_candidate.eea8dfc916fa461fa5eb8bcc",
+          "witness.surface_candidate.555d06e0bf0da3fb694a9f1b",
+          "witness.surface_candidate.423e120d6c9be3b55e63ec5a",
+          "witness.surface_candidate.45a070fb45047dac58213b79",
+          "witness.surface_candidate.5407bc796ad36864b6edca77",
+          "witness.surface_candidate.72d02b30f4d85926c79ef3c7",
+          "witness.surface_candidate.b2f762577c5f21cc29097860",
+          "witness.surface_candidate.f5971cd2dbd9ec2db1ade563",
+          "witness.surface_candidate.97601ad6d2788611325797ab",
+          "witness.surface_candidate.e3abc996aaeb80eedbc01bcd",
+          "witness.surface_candidate.70aabba76822416fe61ecb97",
+          "witness.surface_candidate.43df17e5cdfecce781e1117a",
+          "witness.surface_candidate.bb23c3493d86acf155032504",
+          "witness.surface_candidate.8d40ff95d7b9678701e639d7",
+          "witness.surface_candidate.976a71aa2a9cd7f717f00679"
+        ]
+      },
+      "type": "object"
+    },
+    "witness_inputs": {
+      "additionalProperties": false,
+      "maxProperties": 80,
+      "minProperties": 80,
+      "patternProperties": {
+        "^witness\\.surface_candidate\\.[0-9a-f]{24}$": {
+          "pattern": "^input\\.t3\\.[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "propertyNames": {
+        "enum": [
+          "witness.surface_candidate.2b0b1e7f9e3cdd388aa4a5bf",
+          "witness.surface_candidate.3fe5ce99a89a9c08489551c4",
+          "witness.surface_candidate.55f26173f092eaad36b301fd",
+          "witness.surface_candidate.0b53ccb1b55dfbc85c1a8bdf",
+          "witness.surface_candidate.d06c9ce864a62897ae857aa5",
+          "witness.surface_candidate.63e8eb000228bf7818d05ed7",
+          "witness.surface_candidate.69b8640144b2a9a5feaecfb2",
+          "witness.surface_candidate.9424d211127d37e24df03021",
+          "witness.surface_candidate.233d1e8f70382ac545501579",
+          "witness.surface_candidate.5f55f3e07f6dcb51b881430d",
+          "witness.surface_candidate.797c4942b39ee882d177ced9",
+          "witness.surface_candidate.8cf5f760069748a5e4df1c5f",
+          "witness.surface_candidate.4dd1e60f505c2c5186d56152",
+          "witness.surface_candidate.ed8f39a9c52b08bc318dfbf6",
+          "witness.surface_candidate.fbd40e3ce451e2e1fb7b5da8",
+          "witness.surface_candidate.7259a6ac4a2f108a4801058d",
+          "witness.surface_candidate.db83c88ff8cdbe0a0fd5a51e",
+          "witness.surface_candidate.a13ac86f990f6ecbdf81066a",
+          "witness.surface_candidate.74ab91040985070e8d31a062",
+          "witness.surface_candidate.0758e4898c8d635fef717dab",
+          "witness.surface_candidate.f9d6c3e57acf9ec97e690a28",
+          "witness.surface_candidate.873de7b1dfc2585c48779728",
+          "witness.surface_candidate.0271d737f689c98e1015f990",
+          "witness.surface_candidate.5360fb03fd27f022c1fd9514",
+          "witness.surface_candidate.f4c345cc3f77726bd5e1b006",
+          "witness.surface_candidate.9f9bde077c37a74b08061cfc",
+          "witness.surface_candidate.ab5af0eeddf80033ce804909",
+          "witness.surface_candidate.a83284a46bb9279a9c0ee886",
+          "witness.surface_candidate.bdc2db05c23f69098a5674b8",
+          "witness.surface_candidate.c52642d1e024510cb3545faa",
+          "witness.surface_candidate.b4b2ad37cd4fa10f0a53b11c",
+          "witness.surface_candidate.9570c2e20ecd935fdcd20915",
+          "witness.surface_candidate.ab961414785afbcf49c23b59",
+          "witness.surface_candidate.6a1d3920b805518d9d4421b9",
+          "witness.surface_candidate.8eb47fc767b260764088d93d",
+          "witness.surface_candidate.1d25cadf28ddc01bb1fbab59",
+          "witness.surface_candidate.4253b5a3d88dcf89b27a92e2",
+          "witness.surface_candidate.8ff702fa00db9e059284e628",
+          "witness.surface_candidate.1e8bd3d6945f012f00e42377",
+          "witness.surface_candidate.793e97c9593d4b766f3cb18b",
+          "witness.surface_candidate.ddf3201ec1946a7f9be7f422",
+          "witness.surface_candidate.f533d8d95febbb0b985e2b54",
+          "witness.surface_candidate.918d3893e44f915074104f51",
+          "witness.surface_candidate.af910cc598eaa7806183484d",
+          "witness.surface_candidate.eae9ef439d3cbb7848ac2f75",
+          "witness.surface_candidate.f6dcfb1809c8d601ae70bb0d",
+          "witness.surface_candidate.dd56d8d8b734c4b5dcc3bf7c",
+          "witness.surface_candidate.d1555f9c96d4dfae48fb4921",
+          "witness.surface_candidate.7cc9ed5def214fd110d12d65",
+          "witness.surface_candidate.84624240babce7559db3ea22",
+          "witness.surface_candidate.a6a7b53b627002eafb2df643",
+          "witness.surface_candidate.5834a2169cc6c49a23de3f73",
+          "witness.surface_candidate.d91b3a1881f9eb0f2407461a",
+          "witness.surface_candidate.83127e6d6b1df1d8b6b843ee",
+          "witness.surface_candidate.71cda328872ff32ff34a0084",
+          "witness.surface_candidate.50945d3c515f2553d18641f4",
+          "witness.surface_candidate.712decdbc4b518078295c2c3",
+          "witness.surface_candidate.1a83f372bd2880f4e1facd38",
+          "witness.surface_candidate.a0c050a4744b761f96f13c19",
+          "witness.surface_candidate.32d3f408f6c52d97dff49b62",
+          "witness.surface_candidate.818edf4a23f6ccd7fc981bc2",
+          "witness.surface_candidate.c303b50c88fd8429742afeb6",
+          "witness.surface_candidate.f65360be4f9ddea84005d0b3",
+          "witness.surface_candidate.f328693f5b3d77f42ea27e9b",
+          "witness.surface_candidate.5b6f7fb4c9278cae15fa25cb",
+          "witness.surface_candidate.eea8dfc916fa461fa5eb8bcc",
+          "witness.surface_candidate.555d06e0bf0da3fb694a9f1b",
+          "witness.surface_candidate.423e120d6c9be3b55e63ec5a",
+          "witness.surface_candidate.45a070fb45047dac58213b79",
+          "witness.surface_candidate.5407bc796ad36864b6edca77",
+          "witness.surface_candidate.72d02b30f4d85926c79ef3c7",
+          "witness.surface_candidate.b2f762577c5f21cc29097860",
+          "witness.surface_candidate.f5971cd2dbd9ec2db1ade563",
+          "witness.surface_candidate.97601ad6d2788611325797ab",
+          "witness.surface_candidate.e3abc996aaeb80eedbc01bcd",
+          "witness.surface_candidate.70aabba76822416fe61ecb97",
+          "witness.surface_candidate.43df17e5cdfecce781e1117a",
+          "witness.surface_candidate.bb23c3493d86acf155032504",
+          "witness.surface_candidate.8d40ff95d7b9678701e639d7",
+          "witness.surface_candidate.976a71aa2a9cd7f717f00679"
+        ]
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "contract",
+    "authority",
+    "promotion_state",
+    "upstream",
+    "ordering",
+    "evaluation_count",
+    "proposal_count",
+    "evaluations",
+    "proposals",
+    "evaluation_ids",
+    "proposal_ids",
+    "witness_evaluations",
+    "proposal_hashes",
+    "proposal_ownership",
+    "input_count",
+    "capture_count",
+    "inputs",
+    "captures",
+    "input_ids",
+    "capture_ids",
+    "witness_inputs",
+    "input_captures"
+  ],
+  "title": "Mettaext T3 complete contextual frame-occurrence fragment v0.1",
+  "type": "object"
+}

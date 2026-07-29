@@ -1,0 +1,313 @@
+{
+  "osp_version": "0.1",
+  "package_id": "kenney-mini-arena",
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "-Z",
+    "linear_unit": "meter",
+    "angle_unit": "degree",
+    "transform_convention": {
+      "vector_convention": "column",
+      "euler_interpretation": "intrinsic",
+      "local_matrix_equation": "T*R_Y*R_X*R_Z*S",
+      "global_matrix_equation": "M_parent*M_local"
+    }
+  },
+  "resources": [
+    {
+      "id": "material.colormap",
+      "kind": "material",
+      "uri": "fixture://kenney-mini-arena/materials/colormap.tres",
+      "dependencies": []
+    },
+    {
+      "id": "asset.banner",
+      "kind": "model",
+      "uri": "fixture://kenney-mini-arena/models/banner.glb",
+      "dependencies": ["material.colormap"]
+    },
+    {
+      "id": "asset.column",
+      "kind": "model",
+      "uri": "fixture://kenney-mini-arena/models/column.glb",
+      "dependencies": ["material.colormap"]
+    },
+    {
+      "id": "asset.tree",
+      "kind": "model",
+      "uri": "fixture://kenney-mini-arena/models/tree.glb",
+      "dependencies": ["material.colormap"]
+    },
+    {
+      "id": "asset.bricks",
+      "kind": "model",
+      "uri": "fixture://kenney-mini-arena/models/bricks.glb",
+      "dependencies": ["material.colormap"]
+    },
+    {
+      "id": "asset.statue",
+      "kind": "model",
+      "uri": "fixture://kenney-mini-arena/models/statue.glb",
+      "dependencies": ["material.colormap"]
+    },
+    {
+      "id": "environment.main",
+      "kind": "environment",
+      "uri": "fixture://kenney-mini-arena/environments/main-environment.tres",
+      "dependencies": []
+    }
+  ],
+  "scene": {
+    "id": "scene.mini-arena",
+    "root": {
+      "id": "root.main",
+      "role": "scene_root",
+      "transform": {
+        "position": [0.0, 0.0, 0.0],
+        "rotation": {
+          "representation": "euler_degrees",
+          "order": "YXZ",
+          "degrees": [0.0, 0.0, 0.0]
+        },
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "visible": true
+    },
+    "nodes": [
+      {
+        "id": "environment.world",
+        "kind": "environment_binding",
+        "parent_id": "root.main",
+        "transform": {
+          "position": [0.0, 0.0, 0.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "environment.main"
+      },
+      {
+        "id": "primitive.floor",
+        "kind": "primitive",
+        "parent_id": "root.main",
+        "transform": {
+          "position": [0.0, 0.0, 0.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "role": "floor",
+        "primitive": {
+          "kind": "box",
+          "dimensions": [100.0, 0.001, 100.0],
+          "collision": {
+            "enabled": false,
+            "layer": 1,
+            "mask": 1
+          },
+          "material_binding_id": null
+        }
+      },
+      {
+        "id": "group.view",
+        "kind": "group",
+        "parent_id": "root.main",
+        "transform": {
+          "position": [0.0, 0.45, 0.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [-25.0, 30.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 0.999999]
+        },
+        "visible": true,
+        "role": "camera_rig"
+      },
+      {
+        "id": "camera.main",
+        "kind": "camera",
+        "parent_id": "group.view",
+        "transform": {
+          "position": [0.0, 0.0, 6.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "camera": {
+          "projection": "perspective",
+          "fov_degrees": 40.0,
+          "near": 0.05,
+          "far": 4000.0,
+          "cull_mask": 1048575,
+          "activation": "primary",
+          "environment_binding_id": "environment.main"
+        }
+      },
+      {
+        "id": "light.sun",
+        "kind": "directional_light",
+        "parent_id": "root.main",
+        "transform": {
+          "position": [0.0, 0.0, 0.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [-50.0, 140.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "light": {
+          "color": [1.0, 1.0, 1.0, 1.0],
+          "energy": 1.0,
+          "indirect_energy": 1.0,
+          "shadow": {
+            "enabled": true,
+            "opacity": 0.95
+          },
+          "cull_mask": 4294967295
+        }
+      },
+      {
+        "id": "group.sample",
+        "kind": "group",
+        "parent_id": "root.main",
+        "transform": {
+          "position": [0.0, 0.0, 0.0],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "role": "asset_assembly"
+      },
+      {
+        "id": "instance.banner_1",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [0.735318, 0.0, 0.295037],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 19.99998, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "asset.banner",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      },
+      {
+        "id": "instance.column_1",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [-0.264682, 0.0, 0.295037],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "asset.column",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      },
+      {
+        "id": "instance.tree_1",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [-1.51468, 0.0, 0.295037],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "asset.tree",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      },
+      {
+        "id": "instance.tree_2",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [-1.76468, 0.0, 0.795037],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 45.0, 0.0]
+          },
+          "scale": [0.799999, 0.8, 0.799999]
+        },
+        "visible": true,
+        "resource_id": "asset.tree",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      },
+      {
+        "id": "instance.bricks_1",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [-0.264682, 0.0, 1.54504],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "asset.bricks",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      },
+      {
+        "id": "instance.statue_1",
+        "kind": "asset_instance",
+        "parent_id": "group.sample",
+        "transform": {
+          "position": [1.73532, 0.0, 0.295037],
+          "rotation": {
+            "representation": "euler_degrees",
+            "order": "YXZ",
+            "degrees": [0.0, 0.0, 0.0]
+          },
+          "scale": [1.0, 1.0, 1.0]
+        },
+        "visible": true,
+        "resource_id": "asset.statue",
+        "material_binding_id": "material.colormap",
+        "material_override_id": null
+      }
+    ]
+  },
+  "attached_scripts": [],
+  "required_runtime_services": []
+}

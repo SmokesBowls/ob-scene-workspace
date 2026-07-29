@@ -1,0 +1,1146 @@
+{
+  "authority": "structured_witness",
+  "contract": "mettaext.scene_source_witness.v0.1",
+  "extraction": {
+    "ordering": "ascending_byte_start",
+    "span_convention": "zero_based_half_open",
+    "witness_count": 80,
+    "witness_kind": "surface_candidate"
+  },
+  "producer": {
+    "component": "scene_source_witness_builder",
+    "extractor_id": "unicode-capitalized-surface-occurrence",
+    "extractor_version": "0.1.0",
+    "system": "mettaext"
+  },
+  "promotion_state": "evidence_only",
+  "source": {
+    "byte_size": 4207,
+    "character_count": 4201,
+    "encoding": "UTF-8",
+    "sha256": "b649ece73f9ad052102d82d3fc54591b6fc1ec8c40b1c1dec5d510c86af49529",
+    "vault_relative_path": "book 01/chapter 001/scene_01/scene_01.md"
+  },
+  "witnesses": [
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 7,
+        "byte_start": 2,
+        "char_end": 7,
+        "char_start": 2,
+        "column_end": 8,
+        "column_start": 3,
+        "line": 1
+      },
+      "surface": "Scene",
+      "witness_id": "witness.surface_candidate.2b0b1e7f9e3cdd388aa4a5bf"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 16,
+        "byte_start": 14,
+        "char_end": 16,
+        "char_start": 14,
+        "column_end": 4,
+        "column_start": 2,
+        "line": 2
+      },
+      "surface": "If",
+      "witness_id": "witness.surface_candidate.3fe5ce99a89a9c08489551c4"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 90,
+        "byte_start": 86,
+        "char_end": 90,
+        "char_start": 86,
+        "column_end": 78,
+        "column_start": 74,
+        "line": 2
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.55f26173f092eaad36b301fd"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 99,
+        "byte_start": 97,
+        "char_end": 99,
+        "char_start": 97,
+        "column_end": 87,
+        "column_start": 85,
+        "line": 2
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.0b53ccb1b55dfbc85c1a8bdf"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 151,
+        "byte_start": 148,
+        "char_end": 151,
+        "char_start": 148,
+        "column_end": 4,
+        "column_start": 1,
+        "line": 4
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.d06c9ce864a62897ae857aa5"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 195,
+        "byte_start": 193,
+        "char_end": 195,
+        "char_start": 193,
+        "column_end": 48,
+        "column_start": 46,
+        "line": 4
+      },
+      "surface": "It",
+      "witness_id": "witness.surface_candidate.63e8eb000228bf7818d05ed7"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 276,
+        "byte_start": 269,
+        "char_end": 276,
+        "char_start": 269,
+        "column_end": 129,
+        "column_start": 122,
+        "line": 4
+      },
+      "surface": "Outside",
+      "witness_id": "witness.surface_candidate.69b8640144b2a9a5feaecfb2"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 301,
+        "byte_start": 293,
+        "char_end": 301,
+        "char_start": 293,
+        "column_end": 154,
+        "column_start": 146,
+        "line": 4
+      },
+      "surface": "Oakhaven",
+      "witness_id": "witness.surface_candidate.9424d211127d37e24df03021"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 346,
+        "byte_start": 341,
+        "char_end": 346,
+        "char_start": 341,
+        "column_end": 199,
+        "column_start": 194,
+        "line": 4
+      },
+      "surface": "There",
+      "witness_id": "witness.surface_candidate.233d1e8f70382ac545501579"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 376,
+        "byte_start": 371,
+        "char_end": 376,
+        "char_start": 371,
+        "column_end": 229,
+        "column_start": 224,
+        "line": 4
+      },
+      "surface": "There",
+      "witness_id": "witness.surface_candidate.5f55f3e07f6dcb51b881430d"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 397,
+        "byte_start": 394,
+        "char_end": 397,
+        "char_start": 394,
+        "column_end": 250,
+        "column_start": 247,
+        "line": 4
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.797c4942b39ee882d177ced9"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 519,
+        "byte_start": 514,
+        "char_end": 519,
+        "char_start": 514,
+        "column_end": 6,
+        "column_start": 1,
+        "line": 6
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.8cf5f760069748a5e4df1c5f"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 569,
+        "byte_start": 567,
+        "char_end": 569,
+        "char_start": 567,
+        "column_end": 56,
+        "column_start": 54,
+        "line": 6
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.4dd1e60f505c2c5186d56152"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 684,
+        "byte_start": 682,
+        "char_end": 684,
+        "char_start": 682,
+        "column_end": 171,
+        "column_start": 169,
+        "line": 6
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.ed8f39a9c52b08bc318dfbf6"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 754,
+        "byte_start": 749,
+        "char_end": 754,
+        "char_start": 749,
+        "column_end": 241,
+        "column_start": 236,
+        "line": 6
+      },
+      "surface": "Every",
+      "witness_id": "witness.surface_candidate.fbd40e3ce451e2e1fb7b5da8"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 793,
+        "byte_start": 791,
+        "char_end": 793,
+        "char_start": 791,
+        "column_end": 280,
+        "column_start": 278,
+        "line": 6
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.7259a6ac4a2f108a4801058d"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 893,
+        "byte_start": 889,
+        "char_end": 893,
+        "char_start": 889,
+        "column_end": 5,
+        "column_start": 1,
+        "line": 8
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.db83c88ff8cdbe0a0fd5a51e"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 932,
+        "byte_start": 930,
+        "char_end": 932,
+        "char_start": 930,
+        "column_end": 44,
+        "column_start": 42,
+        "line": 8
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.a13ac86f990f6ecbdf81066a"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1011,
+        "byte_start": 1009,
+        "char_end": 1011,
+        "char_start": 1009,
+        "column_end": 123,
+        "column_start": 121,
+        "line": 8
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.74ab91040985070e8d31a062"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1069,
+        "byte_start": 1066,
+        "char_end": 1069,
+        "char_start": 1066,
+        "column_end": 181,
+        "column_start": 178,
+        "line": 8
+      },
+      "surface": "For",
+      "witness_id": "witness.surface_candidate.0758e4898c8d635fef717dab"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1212,
+        "byte_start": 1208,
+        "char_end": 1212,
+        "char_start": 1208,
+        "column_end": 324,
+        "column_start": 320,
+        "line": 8
+      },
+      "surface": "They",
+      "witness_id": "witness.surface_candidate.f9d6c3e57acf9ec97e690a28"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1249,
+        "byte_start": 1241,
+        "char_end": 1249,
+        "char_start": 1241,
+        "column_end": 361,
+        "column_start": 353,
+        "line": 8
+      },
+      "surface": "Oakhaven",
+      "witness_id": "witness.surface_candidate.873de7b1dfc2585c48779728"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1322,
+        "byte_start": 1321,
+        "char_end": 1322,
+        "char_start": 1321,
+        "column_end": 3,
+        "column_start": 2,
+        "line": 10
+      },
+      "surface": "I",
+      "witness_id": "witness.surface_candidate.0271d737f689c98e1015f990"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1380,
+        "byte_start": 1375,
+        "char_end": 1380,
+        "char_start": 1375,
+        "column_end": 61,
+        "column_start": 56,
+        "line": 10
+      },
+      "surface": "Glass",
+      "witness_id": "witness.surface_candidate.5360fb03fd27f022c1fd9514"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1386,
+        "byte_start": 1381,
+        "char_end": 1386,
+        "char_start": 1381,
+        "column_end": 67,
+        "column_start": 62,
+        "line": 10
+      },
+      "surface": "Coast",
+      "witness_id": "witness.surface_candidate.f4c345cc3f77726bd5e1b006"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1394,
+        "byte_start": 1389,
+        "char_end": 1394,
+        "char_start": 1389,
+        "column_end": 75,
+        "column_start": 70,
+        "line": 10
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.9f9bde077c37a74b08061cfc"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1447,
+        "byte_start": 1445,
+        "char_end": 1447,
+        "char_start": 1445,
+        "column_end": 128,
+        "column_start": 126,
+        "line": 10
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.ab5af0eeddf80033ce804909"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1502,
+        "byte_start": 1498,
+        "char_end": 1502,
+        "char_start": 1498,
+        "column_end": 183,
+        "column_start": 179,
+        "line": 10
+      },
+      "surface": "That",
+      "witness_id": "witness.surface_candidate.a83284a46bb9279a9c0ee886"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1580,
+        "byte_start": 1576,
+        "char_end": 1580,
+        "char_start": 1576,
+        "column_end": 5,
+        "column_start": 1,
+        "line": 12
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.bdc2db05c23f69098a5674b8"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1600,
+        "byte_start": 1598,
+        "char_end": 1600,
+        "char_start": 1598,
+        "column_end": 25,
+        "column_start": 23,
+        "line": 12
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.c52642d1e024510cb3545faa"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1616,
+        "byte_start": 1611,
+        "char_end": 1616,
+        "char_start": 1611,
+        "column_end": 41,
+        "column_start": 36,
+        "line": 12
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.b4b2ad37cd4fa10f0a53b11c"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1653,
+        "byte_start": 1650,
+        "char_end": 1653,
+        "char_start": 1650,
+        "column_end": 78,
+        "column_start": 75,
+        "line": 12
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.9570c2e20ecd935fdcd20915"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1678,
+        "byte_start": 1674,
+        "char_end": 1678,
+        "char_start": 1674,
+        "column_end": 103,
+        "column_start": 99,
+        "line": 12
+      },
+      "surface": "He's",
+      "witness_id": "witness.surface_candidate.ab961414785afbcf49c23b59"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1729,
+        "byte_start": 1724,
+        "char_end": 1729,
+        "char_start": 1724,
+        "column_end": 154,
+        "column_start": 149,
+        "line": 12
+      },
+      "surface": "There",
+      "witness_id": "witness.surface_candidate.6a1d3920b805518d9d4421b9"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1741,
+        "byte_start": 1736,
+        "char_end": 1741,
+        "char_start": 1736,
+        "column_end": 166,
+        "column_start": 161,
+        "line": 12
+      },
+      "surface": "Glass",
+      "witness_id": "witness.surface_candidate.8eb47fc767b260764088d93d"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1747,
+        "byte_start": 1742,
+        "char_end": 1747,
+        "char_start": 1742,
+        "column_end": 172,
+        "column_start": 167,
+        "line": 12
+      },
+      "surface": "Coast",
+      "witness_id": "witness.surface_candidate.1d25cadf28ddc01bb1fbab59"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1752,
+        "byte_start": 1750,
+        "char_end": 1752,
+        "char_start": 1750,
+        "column_end": 177,
+        "column_start": 175,
+        "line": 12
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.4253b5a3d88dcf89b27a92e2"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1799,
+        "byte_start": 1796,
+        "char_end": 1799,
+        "char_start": 1796,
+        "column_end": 224,
+        "column_start": 221,
+        "line": 12
+      },
+      "surface": "But",
+      "witness_id": "witness.surface_candidate.8ff702fa00db9e059284e628"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1818,
+        "byte_start": 1817,
+        "char_end": 1818,
+        "char_start": 1817,
+        "column_end": 243,
+        "column_start": 242,
+        "line": 12
+      },
+      "surface": "I",
+      "witness_id": "witness.surface_candidate.1e8bd3d6945f012f00e42377"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1883,
+        "byte_start": 1880,
+        "char_end": 1883,
+        "char_start": 1880,
+        "column_end": 308,
+        "column_start": 305,
+        "line": 12
+      },
+      "surface": "Not",
+      "witness_id": "witness.surface_candidate.793e97c9593d4b766f3cb18b"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1913,
+        "byte_start": 1912,
+        "char_end": 1913,
+        "char_start": 1912,
+        "column_end": 2,
+        "column_start": 1,
+        "line": 14
+      },
+      "surface": "A",
+      "witness_id": "witness.surface_candidate.ddf3201ec1946a7f9be7f422"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1959,
+        "byte_start": 1957,
+        "char_end": 1959,
+        "char_start": 1957,
+        "column_end": 48,
+        "column_start": 46,
+        "line": 14
+      },
+      "surface": "It",
+      "witness_id": "witness.surface_candidate.f533d8d95febbb0b985e2b54"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 1998,
+        "byte_start": 1989,
+        "char_end": 1996,
+        "char_start": 1989,
+        "column_end": 85,
+        "column_start": 78,
+        "line": 14
+      },
+      "surface": "Elder’s",
+      "witness_id": "witness.surface_candidate.918d3893e44f915074104f51"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2063,
+        "byte_start": 2061,
+        "char_end": 2061,
+        "char_start": 2059,
+        "column_end": 150,
+        "column_start": 148,
+        "line": 14
+      },
+      "surface": "In",
+      "witness_id": "witness.surface_candidate.af910cc598eaa7806183484d"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2072,
+        "byte_start": 2064,
+        "char_end": 2070,
+        "char_start": 2062,
+        "column_end": 159,
+        "column_start": 151,
+        "line": 14
+      },
+      "surface": "Oakhaven",
+      "witness_id": "witness.surface_candidate.eae9ef439d3cbb7848ac2f75"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2163,
+        "byte_start": 2160,
+        "char_end": 2161,
+        "char_start": 2158,
+        "column_end": 250,
+        "column_start": 247,
+        "line": 14
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.f6dcfb1809c8d601ae70bb0d"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2169,
+        "byte_start": 2164,
+        "char_end": 2167,
+        "char_start": 2162,
+        "column_end": 256,
+        "column_start": 251,
+        "line": 14
+      },
+      "surface": "Elder",
+      "witness_id": "witness.surface_candidate.dd56d8d8b734c4b5dcc3bf7c"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2247,
+        "byte_start": 2245,
+        "char_end": 2245,
+        "char_start": 2243,
+        "column_end": 334,
+        "column_start": 332,
+        "line": 14
+      },
+      "surface": "It",
+      "witness_id": "witness.surface_candidate.d1555f9c96d4dfae48fb4921"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2324,
+        "byte_start": 2319,
+        "char_end": 2322,
+        "char_start": 2317,
+        "column_end": 6,
+        "column_start": 1,
+        "line": 16
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.7cc9ed5def214fd110d12d65"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2350,
+        "byte_start": 2346,
+        "char_end": 2348,
+        "char_start": 2344,
+        "column_end": 32,
+        "column_start": 28,
+        "line": 16
+      },
+      "surface": "They",
+      "witness_id": "witness.surface_candidate.84624240babce7559db3ea22"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2415,
+        "byte_start": 2413,
+        "char_end": 2413,
+        "char_start": 2411,
+        "column_end": 97,
+        "column_start": 95,
+        "line": 16
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.a6a7b53b627002eafb2df643"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2551,
+        "byte_start": 2549,
+        "char_end": 2547,
+        "char_start": 2545,
+        "column_end": 231,
+        "column_start": 229,
+        "line": 16
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.5834a2169cc6c49a23de3f73"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2662,
+        "byte_start": 2660,
+        "char_end": 2658,
+        "char_start": 2656,
+        "column_end": 4,
+        "column_start": 2,
+        "line": 18
+      },
+      "surface": "We",
+      "witness_id": "witness.surface_candidate.d91b3a1881f9eb0f2407461a"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2684,
+        "byte_start": 2679,
+        "char_end": 2680,
+        "char_start": 2675,
+        "column_end": 26,
+        "column_start": 21,
+        "line": 18
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.83127e6d6b1df1d8b6b843ee"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2703,
+        "byte_start": 2697,
+        "char_end": 2699,
+        "char_start": 2693,
+        "column_end": 45,
+        "column_start": 39,
+        "line": 18
+      },
+      "surface": "Before",
+      "witness_id": "witness.surface_candidate.71cda328872ff32ff34a0084"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2735,
+        "byte_start": 2733,
+        "char_end": 2731,
+        "char_start": 2729,
+        "column_end": 77,
+        "column_start": 75,
+        "line": 18
+      },
+      "surface": "We",
+      "witness_id": "witness.surface_candidate.50945d3c515f2553d18641f4"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2811,
+        "byte_start": 2807,
+        "char_end": 2807,
+        "char_start": 2803,
+        "column_end": 5,
+        "column_start": 1,
+        "line": 20
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.712decdbc4b518078295c2c3"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2843,
+        "byte_start": 2841,
+        "char_end": 2839,
+        "char_start": 2837,
+        "column_end": 37,
+        "column_start": 35,
+        "line": 20
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.1a83f372bd2880f4e1facd38"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2882,
+        "byte_start": 2877,
+        "char_end": 2878,
+        "char_start": 2873,
+        "column_end": 76,
+        "column_start": 71,
+        "line": 20
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.a0c050a4744b761f96f13c19"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2887,
+        "byte_start": 2884,
+        "char_end": 2883,
+        "char_start": 2880,
+        "column_end": 81,
+        "column_start": 78,
+        "line": 20
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.32d3f408f6c52d97dff49b62"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 2993,
+        "byte_start": 2991,
+        "char_end": 2989,
+        "char_start": 2987,
+        "column_end": 187,
+        "column_start": 185,
+        "line": 20
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.818edf4a23f6ccd7fc981bc2"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3013,
+        "byte_start": 3008,
+        "char_end": 3009,
+        "char_start": 3004,
+        "column_end": 207,
+        "column_start": 202,
+        "line": 20
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.c303b50c88fd8429742afeb6"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3028,
+        "byte_start": 3026,
+        "char_end": 3024,
+        "char_start": 3022,
+        "column_end": 222,
+        "column_start": 220,
+        "line": 20
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.f65360be4f9ddea84005d0b3"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3059,
+        "byte_start": 3057,
+        "char_end": 3055,
+        "char_start": 3053,
+        "column_end": 253,
+        "column_start": 251,
+        "line": 20
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.f328693f5b3d77f42ea27e9b"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3143,
+        "byte_start": 3140,
+        "char_end": 3139,
+        "char_start": 3136,
+        "column_end": 4,
+        "column_start": 1,
+        "line": 22
+      },
+      "surface": "The",
+      "witness_id": "witness.surface_candidate.5b6f7fb4c9278cae15fa25cb"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3166,
+        "byte_start": 3157,
+        "char_end": 3160,
+        "char_start": 3153,
+        "column_end": 25,
+        "column_start": 18,
+        "line": 22
+      },
+      "surface": "Elder’s",
+      "witness_id": "witness.surface_candidate.eea8dfc916fa461fa5eb8bcc"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3241,
+        "byte_start": 3239,
+        "char_end": 3235,
+        "char_start": 3233,
+        "column_end": 100,
+        "column_start": 98,
+        "line": 22
+      },
+      "surface": "It",
+      "witness_id": "witness.surface_candidate.555d06e0bf0da3fb694a9f1b"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3290,
+        "byte_start": 3285,
+        "char_end": 3284,
+        "char_start": 3279,
+        "column_end": 149,
+        "column_start": 144,
+        "line": 22
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.423e120d6c9be3b55e63ec5a"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3493,
+        "byte_start": 3491,
+        "char_end": 3487,
+        "char_start": 3485,
+        "column_end": 3,
+        "column_start": 1,
+        "line": 24
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.45a070fb45047dac58213b79"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3518,
+        "byte_start": 3513,
+        "char_end": 3512,
+        "char_start": 3507,
+        "column_end": 28,
+        "column_start": 23,
+        "line": 24
+      },
+      "surface": "There",
+      "witness_id": "witness.surface_candidate.5407bc796ad36864b6edca77"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3616,
+        "byte_start": 3614,
+        "char_end": 3610,
+        "char_start": 3608,
+        "column_end": 126,
+        "column_start": 124,
+        "line": 24
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.72d02b30f4d85926c79ef3c7"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3748,
+        "byte_start": 3746,
+        "char_end": 3742,
+        "char_start": 3740,
+        "column_end": 258,
+        "column_start": 256,
+        "line": 24
+      },
+      "surface": "As",
+      "witness_id": "witness.surface_candidate.b2f762577c5f21cc29097860"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3795,
+        "byte_start": 3788,
+        "char_end": 3789,
+        "char_start": 3782,
+        "column_end": 305,
+        "column_start": 298,
+        "line": 24
+      },
+      "surface": "Elder's",
+      "witness_id": "witness.surface_candidate.f5971cd2dbd9ec2db1ade563"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3849,
+        "byte_start": 3844,
+        "char_end": 3843,
+        "char_start": 3838,
+        "column_end": 7,
+        "column_start": 2,
+        "line": 26
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.97601ad6d2788611325797ab"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3855,
+        "byte_start": 3851,
+        "char_end": 3849,
+        "char_start": 3845,
+        "column_end": 13,
+        "column_start": 9,
+        "line": 26
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.e3abc996aaeb80eedbc01bcd"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3867,
+        "byte_start": 3862,
+        "char_end": 3861,
+        "char_start": 3856,
+        "column_end": 25,
+        "column_start": 20,
+        "line": 26
+      },
+      "surface": "Elder",
+      "witness_id": "witness.surface_candidate.70aabba76822416fe61ecb97"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3928,
+        "byte_start": 3924,
+        "char_end": 3922,
+        "char_start": 3918,
+        "column_end": 5,
+        "column_start": 1,
+        "line": 28
+      },
+      "surface": "Kael",
+      "witness_id": "witness.surface_candidate.43df17e5cdfecce781e1117a"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 3965,
+        "byte_start": 3963,
+        "char_end": 3959,
+        "char_start": 3957,
+        "column_end": 42,
+        "column_start": 40,
+        "line": 28
+      },
+      "surface": "He",
+      "witness_id": "witness.surface_candidate.bb23c3493d86acf155032504"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 4075,
+        "byte_start": 4070,
+        "char_end": 4069,
+        "char_start": 4064,
+        "column_end": 152,
+        "column_start": 147,
+        "line": 28
+      },
+      "surface": "Elian",
+      "witness_id": "witness.surface_candidate.8d40ff95d7b9678701e639d7"
+    },
+    {
+      "kind": "surface_candidate",
+      "source_span": {
+        "byte_end": 4128,
+        "byte_start": 4124,
+        "char_end": 4122,
+        "char_start": 4118,
+        "column_end": 205,
+        "column_start": 201,
+        "line": 28
+      },
+      "surface": "They",
+      "witness_id": "witness.surface_candidate.976a71aa2a9cd7f717f00679"
+    }
+  ]
+}
