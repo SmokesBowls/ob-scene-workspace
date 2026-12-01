@@ -1,0 +1,340 @@
+{
+  "changed_or_created_files": [
+    {
+      "new_sha256": "7d95d9d1ba4e6a3b20911047e27e8e244850801ca9d281fc0f48b74b7dff4526",
+      "new_size_bytes": 14326,
+      "old_sha256": "7d95d9d1ba4e6a3b20911047e27e8e244850801ca9d281fc0f48b74b7dff4526",
+      "old_size_bytes": 14326,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "b88cc35a515313813b397e62b63526c637dc6a25b23d23adfe97ea4566dc352b",
+      "new_size_bytes": 5294,
+      "old_sha256": "b88cc35a515313813b397e62b63526c637dc6a25b23d23adfe97ea4566dc352b",
+      "old_size_bytes": 5294,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn02.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "0160c4e4cee82682a1198550fa3a56aa6efdda6f9c1555861c0fc84ab0b937fa",
+      "new_size_bytes": 4197,
+      "old_sha256": "0160c4e4cee82682a1198550fa3a56aa6efdda6f9c1555861c0fc84ab0b937fa",
+      "old_size_bytes": 4197,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn03.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "a12515bc983c6349749436c8f72f0701d762b7f6916b4684aa091789d337e922",
+      "new_size_bytes": 2963,
+      "old_sha256": null,
+      "old_size_bytes": null,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/overlays/ch060-sn02-bs01.txt",
+      "reason": "materialize confirmed bs overlay under canonical byte profile"
+    },
+    {
+      "new_sha256": "150c154ce4ce767975a6596ecada2ab37bf0ac8844422dfbf9dc8f83c4f048c0",
+      "new_size_bytes": 4609,
+      "old_sha256": "f9c8b7be73dffc4190d3bf8dc037b253bc86811f48e3b34adf6c624f21f9f00c",
+      "old_size_bytes": 3857,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/chapter060.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "92f55636c873361a292ea46713f4383c67ff8a96a784217fd89603ed5e22aa95",
+      "new_size_bytes": 25681,
+      "old_sha256": "85150abf6c46f86eded786801bf4245b33868e4606adb72ac9e9d840be89547b",
+      "old_size_bytes": 25680,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "c696b322b8aea157711279ee1286b1ad07d84b33f92ef68474696e73597ba2a2",
+      "new_size_bytes": 1587,
+      "old_sha256": "752ddc745807fdc7750701a9ab124412865c5a19b336b7823cbf374181b34951",
+      "old_size_bytes": 1586,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn02.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "f7422a97868950fb63ee1f9debf9d594ea3300b1aba8613cc9cc5e96eaec65e1",
+      "new_size_bytes": 8312,
+      "old_sha256": "067063f6e1e761568e057f597ce091698849e8b84af81cf22ca9b9082a25a83b",
+      "old_size_bytes": 8311,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn03.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "4fac9f5a18f288dbeed161fc16643924c2e542c75cf9f816090e6de0288d233a",
+      "new_size_bytes": 3890,
+      "old_sha256": "8366a17c029b538b1a3892d6499a744660c9cc84edf397bb6fe8b7b3a321e437",
+      "old_size_bytes": 3661,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/chapter061.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "a35c811f396625ee2cf572aadbfb82df2f6ffc6876ee91dd1301120634c226ea",
+      "new_size_bytes": 47422,
+      "old_sha256": "fd433a2509194ee10a4ddf395421bf27cffd7d40ce92c0029bbd8b91845e3d8d",
+      "old_size_bytes": 47421,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/ch062-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "3a4596ddb8a8841fe3843742029376b40c03d9a4d4ae49c0a5cd7ec66a8c0590",
+      "new_size_bytes": 18461,
+      "old_sha256": null,
+      "old_size_bytes": null,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/overlays/ch062-sn01-bs01.txt",
+      "reason": "materialize confirmed bs overlay under canonical byte profile"
+    },
+    {
+      "new_sha256": "6c6321ea8e9979d76d62570c03ff2da6a15de0891ac4c6164904de0260a06fde",
+      "new_size_bytes": 4904,
+      "old_sha256": "904d2d2d23b1912ec83c521fcf80546a4f7b6b4acf023f44f3267f7234bd7315",
+      "old_size_bytes": 4154,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/chapter062.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "5a24e55b9af66d14ae468a26ebbb687f88d69861b75eae86b83e43101b946d57",
+      "new_size_bytes": 53836,
+      "old_sha256": "cfc99a2636715b1c1c21ab0c75562a95df2fdaf82a0b566b789c341c9c8c5cd2",
+      "old_size_bytes": 53835,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/ch063-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "e3d7e08ebb6a70400278666ad07bbdcb0b0364d258ce3568826e68652cdb2246",
+      "new_size_bytes": 638,
+      "old_sha256": "fda66aef5f2b66830d6c12c7571296d9f7b2eba60f6dc906f7bf7b3113f4c629",
+      "old_size_bytes": 671,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/ch063-nar01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "737231dd3074437cf8bf0a91e2fb64f191826f162f3e49dd796949130f230a90",
+      "new_size_bytes": 5269,
+      "old_sha256": "ceecbff77436144689792babfc0f30e456db3114120ddded53b0a8eb2d356fe4",
+      "old_size_bytes": 4928,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/chapter063.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "ded9032b44fd3d9e4e1a3d59cbf54728e96c6ee0b828368eb7784bb5b6e6141b",
+      "new_size_bytes": 19150,
+      "old_sha256": "6cc03bd32b9b2032100b1f44f122993a74b74ea36aed30f1ace631482acf9f12",
+      "old_size_bytes": 19149,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "c6a42008decd23832336dd515980933dcb2b54119f3d437156ddc4b5e9ab3033",
+      "new_size_bytes": 10742,
+      "old_sha256": "c1c67a58e70dc85d11455853fe9572c8db796213b658564e904c7d821634ffb9",
+      "old_size_bytes": 10741,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn02.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "84e4a49d2f331b9b59e73a511cb6eb7a6c11bfebe901e5fc64e17374fe4ab35c",
+      "new_size_bytes": 22807,
+      "old_sha256": "4f4275257cc34e9dfbc3106ad664fd3bac4612b2b331826c431a201810a1be0c",
+      "old_size_bytes": 22806,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn03.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "1abcf3a7c71a693e14a9e686ea5074b81e738bfdf56136ffe6bcc174efb6a08f",
+      "new_size_bytes": 4946,
+      "old_sha256": "4008003e318d3627167cf91f102b8926a7414166db6bf5f8aed454005a6aedfe",
+      "old_size_bytes": 4945,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn04.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "906b066c713275d65e25a68f519927e22dc9cfa446b00602f924e1dfdb1b89f8",
+      "new_size_bytes": 4082,
+      "old_sha256": "0a7558e15ef45db3c479b9b263953cd950da2e21499ceda59b67c4056f47f227",
+      "old_size_bytes": 3853,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/chapter064.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "03a7badb67ec5b97ba1b26a977a44f60670847e10d787e6a7b0fb549c9a7dc46",
+      "new_size_bytes": 5203,
+      "old_sha256": "40a5ea4680196c684f62ad7f0347835ebc9af5457feca04e812300a74f4f9587",
+      "old_size_bytes": 5202,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "628b8c86ffe093ed0078fe06c794b2e17f435e49f0e3c702ee6326d352de8514",
+      "new_size_bytes": 3623,
+      "old_sha256": "dd43057947540f56a30c0a64ff2bf8c51544a153a54eacda80ca91f637b33993",
+      "old_size_bytes": 3622,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn02.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "3f6b7ec01ce48462d37edb2ed078e7dc68358fbfeb6c484cd445752e4b31b6fc",
+      "new_size_bytes": 27366,
+      "old_sha256": "92798b0d164770198ebdd5329f166d17c094af866b4d19bd8cfae3101318d71e",
+      "old_size_bytes": 27365,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn03.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "4701958c97da15aeab45854bac33233f5e0319c61a571fe6c706b4234e39330f",
+      "new_size_bytes": 42522,
+      "old_sha256": "cbf04077d5a6b4f193770b517c51bc95355de02bff56a3597ced852d651e90fe",
+      "old_size_bytes": 42521,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn04.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "6014ebeea7edd5ee6ad5cbf60381471e02f7fd2b70745b85c3c868db078b954b",
+      "new_size_bytes": 10146,
+      "old_sha256": null,
+      "old_size_bytes": null,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/overlays/ch065-sn04-bs01.txt",
+      "reason": "materialize confirmed bs overlay under canonical byte profile"
+    },
+    {
+      "new_sha256": "1fe2aabd70cea2c05fcf682630740fc3b423661161db032936f24e1a36bf2d32",
+      "new_size_bytes": 4921,
+      "old_sha256": "c6817eec1cc7972676caa25c6b41fcdc2e24b48cb8f501f6b1b7f7ee9eea5aca",
+      "old_size_bytes": 4148,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/chapter065.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "b39370dced39c0152f2789141c782fc340fb7d617b5d7ac0b88d98b60a0f06c8",
+      "new_size_bytes": 6149,
+      "old_sha256": "ab32b9c68bc7aa3b3c647163ee79a465a25cdb2d012e3d22f67e6c29c3fddbca",
+      "old_size_bytes": 6148,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "93126578b299467179679d499a4cd14b48db9d6eb2cfc69e8311a8428c968797",
+      "new_size_bytes": 7247,
+      "old_sha256": "fe171fb2de3185a51ec8d65952251b8926de05a96fece4a7b17be9227a88c775",
+      "old_size_bytes": 7246,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn02.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "c6a496f00428ef456b93d2bcab8a424c0d4b1a5681728c30533bae4b1a57f8cd",
+      "new_size_bytes": 12852,
+      "old_sha256": "9c7a5ceec15a34cc5e9d7ee2098903a8e73297c8c0937053a36ecd3d10dde99f",
+      "old_size_bytes": 12851,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn03.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "3eb1c5929931f79d32e93b7a3eb51ecc538b08023a082428d844ecb3b27835db",
+      "new_size_bytes": 21810,
+      "old_sha256": "eac0c35b031a54780eb2b9d5cbadf5df199852d45b3c1a51405b2d6fcd4dc1ae",
+      "old_size_bytes": 21810,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn04.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "2bbf012b465d7b11e27955bc8b4dddc243fa8f2238e410c5647f6363c02bf352",
+      "new_size_bytes": 13107,
+      "old_sha256": "d356624c919354290641d33ddea52d61f7630bf1b0d7eb06c66de5a8fb94082b",
+      "old_size_bytes": 13107,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/scene066-04/ch066-sn04-ns01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "09fd3765b2575d5e22c50090bd6b39e38c5463f7ec4a5a7e688419fa9e1ed5a5",
+      "new_size_bytes": 7346,
+      "old_sha256": "e6251877c6c7c2f10e89c91f50b6b4b8834c61e641a03c026b0450eafbb314a7",
+      "old_size_bytes": 7345,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/scene066-04/scene066-04-ns01/ch066-sn04-ns01-ns01.txt",
+      "reason": "canonical partition-node regeneration: seam=0a0a, trailing-newline=0a"
+    },
+    {
+      "new_sha256": "af91115036ffe4c65feadfc71bc7554f75054dd3e840afce2ec17c2fd1779f81",
+      "new_size_bytes": 5456,
+      "old_sha256": "dbfa219646c60927813b52bc2611da9f9b2f8dabbb8eaa0506c01a16c084d20a",
+      "old_size_bytes": 5029,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/chapter066.manifest.json",
+      "reason": "Book 11 v1 chapter-manifest migration"
+    },
+    {
+      "new_sha256": "e033afe1634bb134083ecf9e6a0311c6c61844d0a5282abb82c10fdecaf05cef",
+      "new_size_bytes": 14165,
+      "old_sha256": null,
+      "old_size_bytes": null,
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/playtime/ch060-sn01.playtime.v1.txt",
+      "reason": "materialize separate playtime derivative; canonical node unchanged"
+    },
+    {
+      "new_sha256": "d07858b26c25f3077e10d1dd395f8f3f4bcb91ff44ebc4e2dbf3aafdeb85665e",
+      "new_size_bytes": 3776,
+      "old_sha256": "c7bf2dcf35eb7376d3df8f6f51d17c96dfbd049543bc1e1ea3c352e00dde26f8",
+      "old_size_bytes": 75,
+      "path": "/mnt/data-drive/codex/ob-codex/manifests/book_11.yaml",
+      "reason": "populate complete canonical Book 11 admission manifest"
+    },
+    {
+      "new_sha256": "2dca2cba7d8614968e0f1c58fa0b232f0bb20945ca5a0e61a9eee65ced2ff913",
+      "new_size_bytes": 12679,
+      "old_sha256": "fcc39a6303d5b3fcc070d908e3c44e14369f745e9cce7afb6b2a51adca55409d",
+      "old_size_bytes": 11812,
+      "path": "/mnt/data-drive/codex/ob-codex/Ob-Scene Scene Decomposition \u2014 Discovery Notes v0.6.md",
+      "reason": "append explicit current-coordinate and canonical-byte-policy addendum"
+    }
+  ],
+  "chapter_sources_unchanged": [
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/060_painted_sky.md",
+      "sha256": "c20ef18504ec62e6c0237d5c9e7d9b3682645f25f3463007a540d5802aa4f03e"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/061_the_heir.md",
+      "sha256": "5e5cca59ff62a1536cd7cdde16c91921cca18fda8c8c195da9a394634b647f3b"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/062_falcon_ridge_showdown.md",
+      "sha256": "3dc6d1ee07c411b1d953abdfb6be34515942a99344743baab4a61dfcf4ad26d0"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/063_the_iron_hand.md",
+      "sha256": "36812ec0fd511ceb49dc213fca4ffd5c8974e2e38becab466af7e415b19959ff"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/064_pass_through_shadow_and_flame.md",
+      "sha256": "493ffe8be9ae9f85d52164a292a628a751e77742d974219342e6bf4c83e53f03"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/065_secrets_of_the_deep.md",
+      "sha256": "94c2e2c93d9c3388ba87bb531a50c6e613f7c004dd1d0a2e1e8c0ded3751279a"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/066_the_first_tongue.md",
+      "sha256": "254fbc4cadd72d4831306c7435c66980abd6ec121a6b4170a304fddd3e815020"
+    }
+  ],
+  "contract": "book-11-scene-structure-migration-receipt.v1",
+  "created_utc": "2026-07-29T12:39:39+00:00",
+  "decisions": {
+    "coverage": "nonblank_prose_exactly_once_outside_metadata",
+    "metadata": "declared_partition_external",
+    "migration": "controlled_regeneration_single_profile",
+    "multi_span_separator_hex": "0a0a",
+    "trailing_newline_hex": "0a"
+  },
+  "non_claims": {
+    "canon_acceptance": false,
+    "godot_invocation": false,
+    "osp_compilation": false,
+    "scene_ingredient_extraction": false
+  },
+  "policy_version": "book-11-scene-structure.v1",
+  "pre_migration_hash_artifact": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/pre-migration-hashes.json",
+  "pre_migration_hash_artifact_sha256": "dc766e680f4a1eaa50d47f5a79a9c4d6b0aa974ea3b8f34697b190e045e2fa58"
+}

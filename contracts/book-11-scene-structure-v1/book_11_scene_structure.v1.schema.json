@@ -1,0 +1,70 @@
+{
+  "$id": "book-11-scene-structure.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "book_id": {"const": "book_11"},
+    "chapters": {
+      "items": {"$ref": "#/$defs/chapter"},
+      "maxItems": 7,
+      "minItems": 7,
+      "type": "array"
+    },
+    "contract": {"const": "book-11-scene-structure.v1"},
+    "order": {"const": 11},
+    "path": {"const": "books/book_11"},
+    "playtime_derivatives": {
+      "items": {"$ref": "#/$defs/derivative"},
+      "maxItems": 1,
+      "minItems": 1,
+      "uniqueItems": true,
+      "type": "array"
+    },
+    "policies": {"$ref": "#/$defs/policies"},
+    "title": {"const": "Book 11"}
+  },
+  "required": ["contract", "book_id", "title", "order", "path", "policies", "chapters", "playtime_derivatives"],
+  "type": "object",
+  "$defs": {
+    "chapter": {
+      "additionalProperties": false,
+      "properties": {
+        "chapter_id": {"pattern": "^ch06[0-6]$", "type": "string"},
+        "manifest_file": {"pattern": "^books/book_11/chapter06[0-6]/chapter06[0-6]\\.manifest\\.json$", "type": "string"},
+        "manifest_sha256": {"$ref": "#/$defs/sha256"},
+        "order": {"maximum": 66, "minimum": 60, "type": "integer"},
+        "source_file": {"pattern": "^books/book_11/06[0-6]_.+\\.(md|txt)$", "type": "string"},
+        "source_sha256": {"$ref": "#/$defs/sha256"},
+        "source_total_lines": {"minimum": 1, "type": "integer"}
+      },
+      "required": ["chapter_id", "order", "source_file", "source_sha256", "source_total_lines", "manifest_file", "manifest_sha256"],
+      "type": "object"
+    },
+    "derivative": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_node_id": {"const": "ch060-sn01"},
+        "canonical_node_sha256": {"$ref": "#/$defs/sha256"},
+        "file": {"const": "books/book_11/chapter060/playtime/ch060-sn01.playtime.v1.txt"},
+        "id": {"const": "ch060-sn01-playtime-v1"},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "transformation_policy": {"const": "remove_reader_facing_subchapter_markers.v1"}
+      },
+      "required": ["id", "file", "sha256", "canonical_node_id", "canonical_node_sha256", "transformation_policy"],
+      "type": "object"
+    },
+    "policies": {
+      "additionalProperties": false,
+      "properties": {
+        "coverage": {"const": "nonblank-prose-exactly-once-outside-metadata"},
+        "metadata": {"const": "declared-partition-external"},
+        "multi_span_separator_hex": {"const": "0a0a"},
+        "trailing_newline_hex": {"const": "0a"},
+        "version": {"const": "book-11-scene-structure.v1"}
+      },
+      "required": ["version", "trailing_newline_hex", "multi_span_separator_hex", "metadata", "coverage"],
+      "type": "object"
+    },
+    "sha256": {"pattern": "^[0-9a-f]{64}$", "type": "string"}
+  }
+}

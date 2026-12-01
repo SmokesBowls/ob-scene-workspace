@@ -1,0 +1,265 @@
+{
+  "admission": "BLOCKED",
+  "artifact_hashes": [
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/Ob-Scene Scene Decomposition — Discovery Notes v0.6.md",
+      "sha256": "2dca2cba7d8614968e0f1c58fa0b232f0bb20945ca5a0e61a9eee65ced2ff913"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn01.txt",
+      "sha256": "7d95d9d1ba4e6a3b20911047e27e8e244850801ca9d281fc0f48b74b7dff4526"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn02.txt",
+      "sha256": "b88cc35a515313813b397e62b63526c637dc6a25b23d23adfe97ea4566dc352b"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/ch060-sn03.txt",
+      "sha256": "0160c4e4cee82682a1198550fa3a56aa6efdda6f9c1555861c0fc84ab0b937fa"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/overlays/ch060-sn02-bs01.txt",
+      "sha256": "a12515bc983c6349749436c8f72f0701d762b7f6916b4684aa091789d337e922"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/playtime/ch060-sn01.playtime.v1.txt",
+      "sha256": "e033afe1634bb134083ecf9e6a0311c6c61844d0a5282abb82c10fdecaf05cef"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn01.txt",
+      "sha256": "92f55636c873361a292ea46713f4383c67ff8a96a784217fd89603ed5e22aa95"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn02.txt",
+      "sha256": "c696b322b8aea157711279ee1286b1ad07d84b33f92ef68474696e73597ba2a2"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/ch061-sn03.txt",
+      "sha256": "f7422a97868950fb63ee1f9debf9d594ea3300b1aba8613cc9cc5e96eaec65e1"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/ch062-sn01.txt",
+      "sha256": "a35c811f396625ee2cf572aadbfb82df2f6ffc6876ee91dd1301120634c226ea"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/overlays/ch062-sn01-bs01.txt",
+      "sha256": "3a4596ddb8a8841fe3843742029376b40c03d9a4d4ae49c0a5cd7ec66a8c0590"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/ch063-nar01.txt",
+      "sha256": "e3d7e08ebb6a70400278666ad07bbdcb0b0364d258ce3568826e68652cdb2246"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/ch063-sn01.txt",
+      "sha256": "5a24e55b9af66d14ae468a26ebbb687f88d69861b75eae86b83e43101b946d57"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn01.txt",
+      "sha256": "ded9032b44fd3d9e4e1a3d59cbf54728e96c6ee0b828368eb7784bb5b6e6141b"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn02.txt",
+      "sha256": "c6a42008decd23832336dd515980933dcb2b54119f3d437156ddc4b5e9ab3033"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn03.txt",
+      "sha256": "84e4a49d2f331b9b59e73a511cb6eb7a6c11bfebe901e5fc64e17374fe4ab35c"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/ch064-sn04.txt",
+      "sha256": "1abcf3a7c71a693e14a9e686ea5074b81e738bfdf56136ffe6bcc174efb6a08f"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn01.txt",
+      "sha256": "03a7badb67ec5b97ba1b26a977a44f60670847e10d787e6a7b0fb549c9a7dc46"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn02.txt",
+      "sha256": "628b8c86ffe093ed0078fe06c794b2e17f435e49f0e3c702ee6326d352de8514"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn03.txt",
+      "sha256": "3f6b7ec01ce48462d37edb2ed078e7dc68358fbfeb6c484cd445752e4b31b6fc"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/ch065-sn04.txt",
+      "sha256": "4701958c97da15aeab45854bac33233f5e0319c61a571fe6c706b4234e39330f"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/overlays/ch065-sn04-bs01.txt",
+      "sha256": "6014ebeea7edd5ee6ad5cbf60381471e02f7fd2b70745b85c3c868db078b954b"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn01.txt",
+      "sha256": "b39370dced39c0152f2789141c782fc340fb7d617b5d7ac0b88d98b60a0f06c8"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn02.txt",
+      "sha256": "93126578b299467179679d499a4cd14b48db9d6eb2cfc69e8311a8428c968797"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn03.txt",
+      "sha256": "c6a496f00428ef456b93d2bcab8a424c0d4b1a5681728c30533bae4b1a57f8cd"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/ch066-sn04.txt",
+      "sha256": "3eb1c5929931f79d32e93b7a3eb51ecc538b08023a082428d844ecb3b27835db"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/scene066-04/ch066-sn04-ns01.txt",
+      "sha256": "2bbf012b465d7b11e27955bc8b4dddc243fa8f2238e410c5647f6363c02bf352"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/scene066-04/scene066-04-ns01/ch066-sn04-ns01-ns01.txt",
+      "sha256": "09fd3765b2575d5e22c50090bd6b39e38c5463f7ec4a5a7e688419fa9e1ed5a5"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/manifests/codex.yaml",
+      "sha256": "babed55cf72a5b7060e9526c0098c8bef8f87b441c45950e23329aba9057215b"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/contracts/book-11-scene-structure-v1/README.md",
+      "sha256": "a24a9afb2c224db51243911b8ab928e47444cffce7f12aa043a866630a38d2dd"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/contracts/book-11-scene-structure-v1/book_11_scene_structure.v1.schema.json",
+      "sha256": "75af74fc760993eda96451e8d8d3b81a39a4ac5aafa89b60ace3a765bb1547ed"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/contracts/book-11-scene-structure-v1/book_11_scene_structure_validation_receipt.v1.schema.json",
+      "sha256": "53ece32f05ad12d5b79f70768f1a2b8248e642628dda7e4fe6ef047d679c4e8d"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/contracts/book-11-scene-structure-v1/migration-policy.md",
+      "sha256": "7c1ed4ab5d89d23e01412891a18f3f07612cbb92f7879b7b5e756417eca81d14"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/independent-semantic-review-secondary.md",
+      "sha256": "1aeb219264475ea0d489e9f45d219626487cc12dfda61e1e00809d5208eed98c"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/independent-semantic-review.md",
+      "sha256": "bda35562d68f35aa31895e0b6fea5a679c3152b696efc9b5b5cf119be33cd01f"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/mechanical-rereview-disposition.md",
+      "sha256": "0a96937849423f0af47570b09107e99ae041d5d208abb410da632c7965bd2b68"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/migration-receipt.json",
+      "sha256": "87a479fa9d4eb473c46dd072934e6735f9bb6d48e9ff8a585173c27f41c4775e"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/pre-migration-hashes.json",
+      "sha256": "dc766e680f4a1eaa50d47f5a79a9c4d6b0aa974ea3b8f34697b190e045e2fa58"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/semantic-review-disagreement-register.md",
+      "sha256": "4fff8b41ee94ec58e92c4743fb4155ba302f7e3f1ee73953af625b332a5103aa"
+    },
+    {
+      "path": "/mnt/data-drive/ob-scene-workspace/tests/test_book_11_scene_structure_v1.py",
+      "sha256": "a19e77c23112750e489b722d72d8933605adba4424980df0e4fc3a994c366cd2"
+    }
+  ],
+  "book_manifest": {
+    "path": "/mnt/data-drive/codex/ob-codex/manifests/book_11.yaml",
+    "sha256": "d07858b26c25f3077e10d1dd395f8f3f4bcb91ff44ebc4e2dbf3aafdeb85665e"
+  },
+  "chapter_manifests": [
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter060/chapter060.manifest.json",
+      "sha256": "150c154ce4ce767975a6596ecada2ab37bf0ac8844422dfbf9dc8f83c4f048c0"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter061/chapter061.manifest.json",
+      "sha256": "4fac9f5a18f288dbeed161fc16643924c2e542c75cf9f816090e6de0288d233a"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter062/chapter062.manifest.json",
+      "sha256": "6c6321ea8e9979d76d62570c03ff2da6a15de0891ac4c6164904de0260a06fde"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter063/chapter063.manifest.json",
+      "sha256": "737231dd3074437cf8bf0a91e2fb64f191826f162f3e49dd796949130f230a90"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter064/chapter064.manifest.json",
+      "sha256": "906b066c713275d65e25a68f519927e22dc9cfa446b00602f924e1dfdb1b89f8"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter065/chapter065.manifest.json",
+      "sha256": "1fe2aabd70cea2c05fcf682630740fc3b423661161db032936f24e1a36bf2d32"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/chapter066/chapter066.manifest.json",
+      "sha256": "af91115036ffe4c65feadfc71bc7554f75054dd3e840afce2ec17c2fd1779f81"
+    }
+  ],
+  "chapter_sources": [
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/060_painted_sky.md",
+      "sha256": "c20ef18504ec62e6c0237d5c9e7d9b3682645f25f3463007a540d5802aa4f03e"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/061_the_heir.md",
+      "sha256": "5e5cca59ff62a1536cd7cdde16c91921cca18fda8c8c195da9a394634b647f3b"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/062_falcon_ridge_showdown.md",
+      "sha256": "3dc6d1ee07c411b1d953abdfb6be34515942a99344743baab4a61dfcf4ad26d0"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/063_the_iron_hand.md",
+      "sha256": "36812ec0fd511ceb49dc213fca4ffd5c8974e2e38becab466af7e415b19959ff"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/064_pass_through_shadow_and_flame.md",
+      "sha256": "493ffe8be9ae9f85d52164a292a628a751e77742d974219342e6bf4c83e53f03"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/065_secrets_of_the_deep.md",
+      "sha256": "94c2e2c93d9c3388ba87bb531a50c6e613f7c004dd1d0a2e1e8c0ded3751279a"
+    },
+    {
+      "path": "/mnt/data-drive/codex/ob-codex/books/book_11/066_the_first_tongue.md",
+      "sha256": "254fbc4cadd72d4831306c7435c66980abd6ec121a6b4170a304fddd3e815020"
+    }
+  ],
+  "contract": "book-11-scene-structure-validation-receipt.v1",
+  "contract_identity": "book-11-scene-structure.v1",
+  "independent_semantic_review": {
+    "findings": 6,
+    "report": "/mnt/data-drive/ob-scene-workspace/evidence/book-11-scene-structure-v1/semantic-review-disagreement-register.md",
+    "report_sha256": "4fff8b41ee94ec58e92c4743fb4155ba302f7e3f1ee73953af625b332a5103aa",
+    "unresolved_blockers": 6,
+    "verdict": "BLOCKED"
+  },
+  "mechanical_validation": {
+    "chapters": 7,
+    "nodes": 23,
+    "overlays": 3,
+    "result": "PASS"
+  },
+  "policies": {
+    "coverage": "nonblank-prose-exactly-once-outside-metadata",
+    "metadata": "declared-partition-external",
+    "multi_span_separator_hex": "0a0a",
+    "trailing_newline_hex": "0a"
+  },
+  "receipt_hash": "f5626f6352afdd8f11eed53b1f4ae8770b236b84bfa83ef4933b09c63803ba5a",
+  "receipt_hash_canonicalization": "sha256-utf8-json-sort-keys-compact-excluding-receipt_hash",
+  "replay": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python -I -B gates/validate_book_11_scene_structure_v1.py --workspace /mnt/data-drive/ob-scene-workspace --codex-root /mnt/data-drive/codex/ob-codex",
+    "entrypoint": "/mnt/data-drive/ob-scene-workspace/gates/validate_book_11_scene_structure_v1.py"
+  },
+  "tests": {
+    "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONDONTWRITEBYTECODE=1 python -I -B -m pytest -p no:cacheprovider tests/test_book_11_scene_structure_v1.py -q",
+    "passed": 40,
+    "result": "PASS"
+  },
+  "validator": {
+    "path": "/mnt/data-drive/ob-scene-workspace/gates/validate_book_11_scene_structure_v1.py",
+    "sha256": "f0d41625f7e0bb639a1e3e851ca772344e6d297f06a17e0b1343d8e3ca68b43a"
+  }
+}
